@@ -1,0 +1,283 @@
+.report-modal textarea {
+  width: 100%;
+  min-height: 132px;
+  resize: vertical;
+  border: 1px solid black;
+  border-radius: 14px;
+  outline: 0;
+  padding: 12px;
+  color: #e7e9ea;
+  background: #1f1f28;
+  line-height: 1.45;
+  transition: border-color 0.2s ease;
+}
+
+.report-modal textarea:focus {
+  border-color: #e7e9ea;
+}
+
+.report-modal textarea::placeholder {
+  color: #6b7280;
+}
+
+.report-modal-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.report-modal-actions span {
+  color: #6b7280;
+  font-weight: 800;
+}
+
+.report-modal-actions button {
+  min-width: 160px;
+  padding: 0 16px;
+}
+
+.feedback-modal {
+  width: min(420px, 100%);
+}
+
+.feedback-modal-body {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0 4px;
+}
+
+.feedback-modal-body > svg {
+  width: 44px;
+  height: 44px;
+  color: #22c55e;
+}
+
+.feedback-modal-error .feedback-modal-body > svg {
+  color: #ef4444;
+}
+
+.feedback-modal-info .feedback-modal-body > svg {
+  color: #38bdf8;
+}
+
+.feedback-modal-body p {
+  margin: 0;
+  color: #d6d9db;
+  line-height: 1.5;
+}
+
+.score-ring {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: rgba(74, 214, 196, 0.16);
+  color: #4ad6c4;
+  font-weight: 950;
+}
+
+.questions {
+  display: grid;
+  gap: 14px;
+  margin: 22px 0;
+}
+
+.quiz-progress {
+  height: 8px;
+  overflow: hidden;
+  margin: 18px 0 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.quiz-progress span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #4ad6c4;
+  transition: width 220ms ease;
+}
+
+.question {
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  background: #18181f;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.question:hover {
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.single-question {
+  margin-bottom: 18px;
+}
+
+.question p {
+  margin-bottom: 12px;
+  color: rgba(255, 255, 255, 0.88);
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.option {
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  color: #d1d5db;
+  background: #1f1f28;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.option:hover {
+  background: #252530;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.option.active {
+  color: #0f0f14;
+  background: #4ad6c4;
+  border-color: #4ad6c4;
+}
+
+.approved-panel {
+  display: grid;
+  gap: 16px;
+  margin-top: clamp(120px, 24vh, 210px);
+  text-align: center;
+}
+
+.auth-panel {
+  display: grid;
+  gap: 16px;
+  margin-top: clamp(80px, 18vh, 160px);
+  text-align: center;
+}
+
+.auth-actions {
+  display: grid;
+  gap: 10px;
+}
+
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #6b7280;
+  font-size: 0.78rem;
+  font-weight: 850;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: "";
+  height: 1px;
+  flex: 1 1 auto;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.auth-captcha {
+  display: grid;
+  gap: 8px;
+  min-height: 68px;
+}
+
+.auth-captcha span {
+  color: #6b7280;
+  font-size: 0.82rem;
+}
+
+.auth-button {
+  min-height: 54px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 18px;
+  color: #ffffff;
+  background: #1f1f28;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-weight: 950;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.auth-button:hover:not(:disabled) {
+  background: #2a2a35;
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.auth-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.54;
+}
+
+button.post-button {
+  background-color: #ffb347;
+  color: #ffffff;
+}
+
+button.post-button:hover:not(:disabled) {
+  background-color: #ffb347;
+}
+
+.auth-button svg,
+.icon-button svg,
+.post-button svg,
+.post-stats svg,
+.feed-tools svg {
+  width: 18px;
+  height: 18px;
+  color: white;
+}
+
+.feed-screen {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow: hidden;
+  padding-top: 4px;
+}
+
+.feed-layout,
+.feed-sidebar {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.feed-layout {
+  flex: 1 1 auto;
+}
+
+.feed-header,
+.composer-actions,
+.post-meta,
+.post-stats,
+.feed-tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

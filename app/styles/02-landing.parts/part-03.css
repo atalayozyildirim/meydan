@@ -1,0 +1,14 @@
+.auth-button:hover:not(:disabled) {
+  background-color: #2a2a35;
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.auth-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.54;
+}
+
+.auth-button svg {
+  width: 20px;
+  height: 20px;
+}

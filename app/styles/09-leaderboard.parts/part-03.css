@@ -1,0 +1,33 @@
+.following-person strong {
+  color: #e7e9ea;
+  font-size: 1rem;
+}
+
+.following-person small,
+.following-person em {
+  color: #71767b;
+  font-size: 0.82rem;
+  font-style: normal;
+  font-weight: 800;
+}
+
+.following-card-actions {
+  display: grid;
+  justify-items: end;
+  gap: 8px;
+}
+
+.following-card-actions .profile-chip-row {
+  justify-content: flex-end;
+}
+
+.following-unfollow {
+  min-height: 36px;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.following-unfollow svg {
+  width: 16px;
+  height: 16px;
+}

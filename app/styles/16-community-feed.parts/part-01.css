@@ -1,0 +1,284 @@
+.creator-approval-kicker .eyebrow {
+  margin: 0;
+}
+
+
+.creator-approval-kicker span,
+.creator-approval-steps span {
+  display: inline-flex;
+  min-height: 32px;
+  align-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  padding: 0 12px;
+  color: #fff8f0;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 0.78rem;
+  font-weight: 950;
+}
+
+
+.creator-approval-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+
+.creator-approval-card .identity-form {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+  margin-top: 18px;
+}
+
+
+.creator-approval-card .identity-form input:nth-of-type(3),
+.creator-approval-card .identity-form input:nth-of-type(4),
+.creator-approval-card .identity-form input:nth-of-type(5),
+.creator-approval-card .identity-form input:nth-of-type(6),
+.creator-approval-card .provider-modal-message,
+.creator-approval-card .creator-phone-otp,
+.creator-approval-card .provider-connect-grid,
+.creator-approval-card .identity-form .post-button {
+  grid-column: 1 / -2;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+
+.creator-approval-card .identity-form input,
+.creator-approval-card .wallet-field-label select {
+  min-height: 58px;
+  padding: 0 18px;
+  border-color: rgba(255, 255, 255, 0.13);
+  border-radius: 16px;
+  color: #f5f7f8;
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 1rem;
+  font-weight: 900;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+
+.creator-approval-card .identity-form input::placeholder {
+  color: #7f858a;
+}
+
+
+.creator-approval-card .identity-form input:focus,
+.creator-approval-card .wallet-field-label select:focus {
+  border-color: #ff8b67;
+  box-shadow: 0 0 0 4px rgba(255, 139, 103, 0.16);
+}
+
+
+.creator-approval-card .wallet-field-label {
+  color: #aeb4ba;
+  font-size: 0.92rem;
+  font-weight: 850;
+}
+
+
+.creator-approval-card .post-button {
+  min-height: 58px;
+  justify-self: start;
+  padding: 0 22px;
+  border-radius: 999px;
+  color: #fff;
+  background: linear-gradient(135deg, #ff5f8f, #ff8b67);
+  box-shadow: 0 16px 34px rgba(255, 95, 143, 0.26);
+}
+
+
+.provider-connect-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+
+.provider-connect-button {
+  justify-content: flex-start;
+  gap: 12px;
+  min-width: 0;
+  min-height: 72px;
+  text-decoration: none;
+  background: #53fc18;
+  color: #061405;
+  border: 1px solid rgba(83, 252, 24, 0.55);
+  box-shadow: 0 12px 28px rgba(83, 252, 24, 0.2);
+}
+
+
+.provider-connect-button.twitch {
+  background: #9146ff;
+  color: #fff;
+  border-color: rgba(145, 70, 255, 0.65);
+  box-shadow: 0 12px 28px rgba(145, 70, 255, 0.2);
+}
+
+
+.provider-connect-button.connected {
+  outline: 2px solid rgba(255, 255, 255, 0.42);
+  outline-offset: 2px;
+}
+
+
+.provider-connect-button span:last-child {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  text-align: left;
+}
+
+
+.provider-connect-button strong,
+.provider-connect-button small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+.provider-connect-button small {
+  font-size: 0.72rem;
+  font-weight: 850;
+  opacity: 0.84;
+}
+
+
+.provider-connect-button[aria-disabled="true"] {
+  pointer-events: none;
+  opacity: 0.55;
+}
+
+
+.provider-brand-mark {
+  display: inline-grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 10px;
+  font-size: 1.08rem;
+  font-weight: 1000;
+  line-height: 1;
+  flex: 0 0 auto;
+}
+
+
+.provider-brand-mark.kick {
+  color: #53fc18;
+  background: #071104;
+}
+
+
+.provider-brand-mark.twitch {
+  color: #9146ff;
+  background: #fff;
+}
+
+
+.provider-submit-state {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  grid-column: 1 / -1;
+}
+
+
+.provider-submit-state span {
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #2c3338;
+  border-radius: 999px;
+  padding: 0 12px;
+  color: #8f969c;
+  background: #070808;
+  font-size: 0.82rem;
+  font-weight: 900;
+}
+
+
+.provider-submit-state span.ready {
+  border-color: rgba(83, 252, 24, 0.5);
+  color: #53fc18;
+  background: rgba(83, 252, 24, 0.1);
+}
+
+
+.provider-modal-message {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(255, 159, 10, 0.42);
+  border-radius: 12px;
+  padding: 10px 12px;
+  color: #ffd2a1;
+  background: rgba(255, 159, 10, 0.1);
+  font-size: 0.9rem;
+  font-weight: 850;
+  line-height: 1.35;
+}
+
+
+.provider-modal-message.success {
+  border-color: rgba(83, 252, 24, 0.4);
+  color: #a8ff8a;
+  background: rgba(83, 252, 24, 0.1);
+}
+
+
+.provider-modal-message svg {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+}
+
+
+.creator-phone-otp {
+  display: grid;
+  gap: 10px;
+  border: 1px solid #202327;
+  border-radius: 14px;
+  padding: 12px;
+  background: #050505;
+}
+
+
+.creator-phone-otp-head,
+.creator-phone-otp-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.creator-phone-otp-head strong {
+  color: #e7e9ea;
+  font-size: 0.95rem;
+}
+
+
+.creator-phone-otp .outline-pill,
+.creator-phone-otp .post-button {
+  min-height: 44px;
+  padding: 0 16px;
+  justify-self: stretch;
+  white-space: nowrap;
+}
+
+
+.creator-phone-otp p {
+  margin: 0;
+  color: #ffd2a1;
+  font-size: 0.84rem;
+  font-weight: 850;
+}

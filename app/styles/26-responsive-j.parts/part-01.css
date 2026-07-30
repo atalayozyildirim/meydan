@@ -1,0 +1,282 @@
+.studio-professional-card svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+
+.studio-professional-card span,
+.studio-professional-card small {
+  display: block;
+  color: #71767b;
+  font-size: 0.72rem;
+  line-height: 1.25;
+}
+
+
+.studio-professional-card strong {
+  display: block;
+  margin: 3px 0;
+  color: #e7e9ea;
+  font-size: 1.1rem;
+  line-height: 1.1;
+}
+
+
+.studio-advanced-chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+
+.studio-advanced-chart-panel {
+  min-height: 240px;
+  padding: 14px;
+  border: 1px solid #2f3336;
+  border-radius: 12px;
+  background: #050505;
+}
+
+
+.studio-advanced-chart {
+  min-height: 180px;
+}
+
+
+.studio-daily-broadcasts {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #2f3336;
+}
+
+
+.studio-streamcharts-daily .studio-daily-broadcasts {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+
+.studio-daily-broadcasts-head {
+  margin-bottom: 10px;
+}
+
+
+.studio-daily-broadcasts-head .copy {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.82rem;
+  color: #71767b;
+}
+
+
+.studio-daily-picker {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+
+.studio-daily-pill {
+  flex-shrink: 0;
+  display: grid;
+  gap: 2px;
+  min-width: 108px;
+  padding: 10px 12px;
+  border: 1px solid #2f3336;
+  border-radius: 10px;
+  background: #050505;
+  color: #aab0b5;
+  text-align: left;
+  cursor: pointer;
+}
+
+
+.studio-daily-pill strong {
+  color: #e7e9ea;
+  font-size: 0.88rem;
+}
+
+
+.studio-daily-pill small {
+  color: #1d9bf0;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+
+.studio-daily-pill.active {
+  background: rgba(231, 233, 234, 0.04);
+}
+
+
+.studio-daily-pill.has-data {
+  border-color: #3d4144;
+}
+
+
+.studio-daily-detail-card {
+  margin-top: 12px;
+  border: 1px solid #2f3336;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+
+.studio-daily-detail-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid #2f3336;
+  background: #050505;
+}
+
+
+.studio-daily-detail-head h3 {
+  margin: 0;
+  color: #e7e9ea;
+}
+
+
+.studio-daily-detail-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+
+.studio-daily-detail-stats article {
+  padding: 6px 10px;
+  border: 1px solid #2f3336;
+  border-radius: 8px;
+  text-align: center;
+}
+
+
+.studio-daily-detail-stats span {
+  display: block;
+  font-size: 0.68rem;
+  color: #71767b;
+}
+
+
+.studio-daily-detail-stats strong {
+  font-size: 0.95rem;
+  color: #e7e9ea;
+}
+
+
+.studio-session-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+
+.studio-session-item {
+  display: grid;
+  gap: 10px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #2f3336;
+}
+
+
+.studio-session-item:last-child {
+  border-bottom: 0;
+}
+
+
+.studio-session-time {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.studio-session-time svg {
+  width: 16px;
+  height: 16px;
+  color: #71767b;
+}
+
+
+.studio-session-time strong {
+  color: #e7e9ea;
+  font-size: 0.9rem;
+}
+
+
+.studio-session-time small {
+  display: block;
+  color: #71767b;
+  font-size: 0.78rem;
+}
+
+
+.studio-session-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+
+
+.studio-session-metrics span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: #aab0b5;
+}
+
+
+.studio-session-metrics svg {
+  width: 14px;
+  height: 14px;
+}
+
+
+.studio-overview-tab .studio-streamcharts {
+  overflow-y: auto;
+  max-height: 100%;
+}
+
+
+.studio-overview-ai {
+  overflow-y: auto;
+  max-height: 100%;
+}
+
+
+.studio-ai-list-compact {
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+
+.studio-panel-section {
+  margin: 0 !important;
+}
+
+
+.studio-list-cap-note {
+  margin: 12px 0 0;
+  color: #8b98a5;
+  font-size: 0.82rem;
+  font-weight: 850;
+}
+
+
+.studio-page .kick-link-card,
+.studio-page .studio-chatter-grid article,
+.studio-page .wallet-history-list article,
+.studio-giveaway-entries article {
+  content-visibility: auto;
+  contain-intrinsic-size: 92px;
+}

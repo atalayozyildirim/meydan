@@ -1,0 +1,279 @@
+.wallet-history-list-modern small {
+  grid-column: 1 / -1;
+}
+
+.wallet-empty-state {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding: 28px 16px;
+  border: 1px dashed rgba(255, 255, 255, 0.13);
+  border-radius: 12px;
+  color: var(--wallet-ink);
+  background: rgba(255, 255, 255, 0.025);
+  text-align: center;
+}
+
+.wallet-empty-state span {
+  width: 46px;
+  height: 46px;
+}
+
+.wallet-empty-state small {
+  max-width: 420px;
+}
+
+@media (max-width: 920px) {
+  .store-page {
+    padding: 12px;
+  }
+
+  .wallet-dashboard-grid,
+  .wallet-dashboard-stats,
+  .store-product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wallet-summary-card,
+  .store-products-panel {
+    grid-column: 1 / -1;
+  }
+
+  .wallet-notice-banner,
+  .boost-option-card {
+    grid-template-columns: 44px minmax(0, 1fr);
+  }
+
+  .wallet-notice-banner .wallet-primary-button,
+  .boost-option-actions {
+    grid-column: 1 / -1;
+    justify-content: stretch;
+  }
+
+  .boost-option-actions .wallet-secondary-button {
+    flex: 1;
+  }
+}
+
+@media (max-width: 560px) {
+  .store-page .feed-title {
+    padding: 14px;
+  }
+
+  .wallet-summary-card,
+  .store-products-panel,
+  .wallet-history-panel {
+    padding: 13px;
+  }
+
+  .wallet-summary-meta,
+  .store-product-card {
+    grid-template-columns: 1fr;
+  }
+
+  .store-product-card {
+    align-items: start;
+  }
+
+  .store-product-card > svg {
+    display: none;
+  }
+
+  .store-product-state {
+    width: fit-content;
+  }
+
+  .wallet-primary-button,
+  .wallet-secondary-button {
+    width: 100%;
+    white-space: normal;
+  }
+}
+
+.social-shell:not(.auth-shell):has(.store-page) {
+  --app-nav-left: max(0px, calc((100vw - 1540px) / 2));
+  width: min(1540px, 100%);
+  grid-template-columns: 260px minmax(0, 1280px);
+}
+
+.store-page {
+  width: min(1280px, 100%);
+  max-width: 1280px;
+  padding: 16px 22px 28px;
+}
+
+.store-page .feed-title {
+  min-height: 0;
+  margin-bottom: 12px;
+  padding: 12px 14px;
+}
+
+.store-page .feed-title h1 {
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+  line-height: 1.05;
+}
+
+.store-page .feed-title .eyebrow {
+  margin-bottom: 3px;
+}
+
+.wallet-dashboard-grid {
+  grid-template-columns: 360px minmax(0, 1fr);
+  gap: 24px;
+}
+
+.wallet-left-rail,
+.wallet-main-column {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+
+.wallet-summary-card {
+  grid-column: auto;
+  min-height: 0;
+  gap: 12px;
+  padding: 16px;
+}
+
+.wallet-summary-balance {
+  padding: 12px 0 10px;
+}
+
+.wallet-summary-balance strong {
+  font-size: clamp(2rem, 3vw, 2.6rem);
+}
+
+.wallet-summary-meta {
+  gap: 8px;
+}
+
+.wallet-summary-meta div {
+  padding: 9px 10px;
+}
+
+.wallet-summary-meta dd {
+  font-size: 0.98rem;
+}
+
+.wallet-summary-id dd {
+  font-size: 0.74rem;
+}
+
+.store-products-panel,
+.wallet-history-panel {
+  grid-column: auto;
+  gap: 12px;
+  padding: 14px;
+}
+
+.wallet-panel-head h2 {
+  font-size: 1.18rem;
+}
+
+.store-product-grid {
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.store-product-card {
+  min-height: 76px;
+  grid-template-columns: 36px minmax(0, 1fr) auto 16px;
+  gap: 9px;
+  padding: 10px;
+}
+
+.store-product-icon {
+  width: 36px;
+  height: 36px;
+}
+
+.store-product-icon svg,
+.wallet-notice-icon svg,
+.boost-option-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.store-product-copy strong,
+.wallet-notice-copy strong,
+.boost-option-copy strong {
+  font-size: 0.94rem;
+}
+
+.store-product-copy small,
+.wallet-notice-copy small,
+.boost-option-copy small {
+  font-size: 0.76rem;
+}
+
+.store-product-state,
+.boost-section-head small {
+  min-height: 24px;
+  padding-inline: 8px;
+  font-size: 0.68rem;
+}
+
+.wallet-notice-banner {
+  grid-template-columns: 36px minmax(0, 1fr) auto;
+  gap: 10px;
+  padding: 10px 12px;
+}
+
+.wallet-notice-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+}
+
+.wallet-notice-copy {
+  gap: 2px;
+}
+
+.wallet-notice-copy small,
+.boost-option-copy small {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.wallet-primary-button,
+.wallet-secondary-button {
+  min-height: 34px;
+  gap: 6px;
+  padding: 0 11px;
+  font-size: 0.82rem;
+}
+
+.wallet-primary-button svg,
+.wallet-secondary-button svg {
+  width: 15px;
+  height: 15px;
+}
+
+.boost-section {
+  gap: 8px;
+}
+
+.boost-option-grid {
+  gap: 8px;
+}
+
+.boost-option-card {
+  min-height: 76px;
+  grid-template-columns: 38px minmax(0, 1fr) auto;
+  gap: 10px;
+  padding: 9px 10px;
+}
+
+.boost-option-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+}
+
+.boost-option-copy {
+  gap: 2px;
+}

@@ -1,0 +1,236 @@
+.session-loading-card strong {
+  color: #e7e9ea;
+  font-size: 1.35rem;
+}
+
+
+.session-loading-card p {
+  margin: 0;
+  color: #71767b;
+  font-weight: 750;
+}
+
+
+.session-loader {
+  position: relative;
+  width: 92px;
+  height: 92px;
+  animation: sessionFireFloat 1.1s ease-in-out infinite;
+}
+
+
+.session-loader span {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  display: block;
+  transform-origin: 50% 84%;
+}
+
+
+.session-fire-glow {
+  width: 92px;
+  height: 92px;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle, rgba(255, 207, 77, 0.34), transparent 58%),
+    radial-gradient(circle, rgba(255, 54, 84, 0.14), transparent 72%);
+  filter: blur(1px);
+  animation: sessionFireGlow 860ms ease-in-out infinite;
+}
+
+
+.session-fire-flame {
+  width: 54px;
+  height: 68px;
+  border-radius: 68% 22% 62% 34%;
+  background: linear-gradient(160deg, #fff07a 0%, #ff9a1f 46%, #f43f5e 100%);
+  box-shadow:
+    0 0 24px rgba(255, 122, 25, 0.86),
+    0 0 42px rgba(244, 63, 94, 0.28);
+  transform: translateY(2px) rotate(-12deg);
+  animation: sessionFireFlicker 520ms ease-in-out infinite alternate;
+}
+
+
+.session-fire-flame-back {
+  width: 42px;
+  height: 58px;
+  background: linear-gradient(160deg, #ffca45 0%, #ff621c 52%, #c91f46 100%);
+  opacity: 0.7;
+  transform: translate(13px, 9px) rotate(18deg);
+  animation-delay: 110ms;
+}
+
+
+.session-fire-core {
+  width: 22px;
+  height: 34px;
+  bottom: 11px;
+  border-radius: 70% 22% 58% 36%;
+  background: linear-gradient(180deg, #fffbe0 0%, #ffd447 100%);
+  transform: rotate(8deg);
+  animation: sessionFireCore 430ms ease-in-out infinite alternate;
+}
+
+
+@keyframes sessionFireFloat {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-3px) scale(1.02);
+  }
+}
+
+
+@keyframes sessionFireGlow {
+  0%,
+  100% {
+    opacity: 0.58;
+    transform: scale(0.88);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+
+@keyframes sessionFireFlicker {
+  from {
+    transform: translateY(5px) scale(0.9) rotate(-16deg);
+  }
+  to {
+    transform: translateY(-3px) scale(1.08) rotate(-4deg);
+  }
+}
+
+
+@keyframes sessionFireCore {
+  from {
+    opacity: 0.74;
+    transform: translateY(4px) scale(0.75) rotate(2deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(-2px) scale(1.05) rotate(13deg);
+  }
+}
+
+
+.public-feed-banner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px 14px;
+  padding: 14px 16px;
+  border-bottom: 1px solid #2f3336;
+  background: #000;
+}
+
+
+.public-feed-banner strong {
+  color: #e7e9ea;
+}
+
+
+.public-feed-banner span {
+  color: #71767b;
+  font-weight: 800;
+}
+
+
+.public-feed-banner .post-button {
+  grid-row: 1 / span 2;
+  grid-column: 2;
+  padding: 0 18px;
+  text-decoration: none;
+}
+
+
+.match-disabled-card {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  max-width: 680px;
+  padding: 28px 16px;
+}
+
+
+.match-disabled-card > svg {
+  width: 42px;
+  height: 42px;
+  color: #f43f5e;
+}
+
+
+.match-disabled-card h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.8rem);
+}
+
+
+.match-disabled-card p:last-child {
+  max-width: 54ch;
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+
+.ad-card {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid #2f3336;
+  background: #020202;
+}
+
+
+.ad-card-empty {
+  min-height: 0;
+  height: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+}
+
+
+.ad-card p {
+  margin: 8px 0 10px;
+  color: #e7e9ea;
+  line-height: 1.45;
+}
+
+
+.ad-avatar {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  color: #fff;
+  background: linear-gradient(135deg, #1d9bf0, #4ad6c4);
+}
+
+
+.ad-avatar svg {
+  width: 22px;
+  height: 22px;
+}
+
+
+.ad-cta,
+.ad-label {
+  display: inline-flex;
+  width: fit-content;
+  padding: 5px 9px;
+  border-radius: 999px;
+  color: #1d9bf0;
+  background: rgba(29, 155, 240, 0.12);
+  font-size: 0.78rem;
+  font-weight: 900;
+}

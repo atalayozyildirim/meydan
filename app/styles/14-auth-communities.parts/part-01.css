@@ -1,0 +1,284 @@
+.admin-store-toggle {
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  border: 1px solid #2f3336;
+  border-radius: 999px;
+  color: #e7e9ea;
+  font-weight: 900;
+}
+
+
+.admin-store-boost label,
+.admin-store-form label {
+  display: grid;
+  gap: 7px;
+  color: #71767b;
+  font-size: 0.82rem;
+  font-weight: 900;
+}
+
+
+.admin-store-boost input,
+.admin-store-form input,
+.admin-store-form select {
+  min-width: 0;
+  min-height: 42px;
+  padding: 0 12px;
+  border: 1px solid #2f3336;
+  border-radius: 12px;
+  outline: 0;
+  color: #e7e9ea;
+  background: #000;
+  font-weight: 850;
+}
+
+.admin-payment-maintenance-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 0 18px;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  background: #07090a;
+}
+
+.admin-payment-maintenance-panel > div {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-payment-maintenance-panel svg {
+  width: 22px;
+  height: 22px;
+  color: #8ecdf8;
+}
+
+.admin-payment-maintenance-panel strong,
+.admin-payment-maintenance-panel span {
+  display: block;
+}
+
+.admin-payment-maintenance-panel span {
+  margin-top: 3px;
+  color: #8b98a5;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+.admin-subsection-head {
+  margin-top: 28px;
+}
+
+.admin-store-badge-grid {
+  margin-top: 12px;
+}
+
+
+.admin-search {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  border: 1px solid #2f3336;
+  border-radius: 999px;
+  background: #000;
+}
+
+
+.admin-search svg {
+  width: 18px;
+  height: 18px;
+  color: #71767b;
+}
+
+
+.admin-search input {
+  min-width: 0;
+  width: 100%;
+  border: 0;
+  outline: 0;
+  color: #e7e9ea;
+  background: transparent;
+}
+
+
+.admin-search input::placeholder {
+  color: #71767b;
+}
+
+
+.admin-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+
+.admin-user-row {
+  grid-template-columns: minmax(220px, 1fr) minmax(0, 1.9fr);
+}
+
+
+.admin-user-info {
+  min-width: 0;
+}
+
+
+.admin-user-info strong {
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+.admin-user-info p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 8px;
+}
+
+
+.admin-user-info p span {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+
+.admin-row p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+
+.admin-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  min-width: 0;
+}
+
+
+.admin-actions button {
+  padding: 0 10px;
+  white-space: nowrap;
+}
+
+
+.admin-actions .admin-contact-link {
+  min-height: 38px;
+  padding: 0 10px;
+}
+
+
+.admin-actions button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+
+.admin-actions svg {
+  width: 16px;
+  height: 16px;
+}
+
+
+.admin-actions .danger-action {
+  color: #fff8f0;
+  background: rgba(255, 95, 143, 0.28);
+  border: 1px solid rgba(255, 95, 143, 0.38);
+}
+
+
+.admin-actions .report-dismiss-action {
+  color: #ffd166;
+  border: 1px solid rgba(255, 209, 102, 0.36);
+  background: rgba(255, 209, 102, 0.1);
+}
+
+
+.admin-user-row .admin-select {
+  flex: 1 1 160px;
+  min-width: 150px;
+}
+
+
+.admin-user-row .admin-actions button {
+  flex: 0 0 auto;
+}
+
+
+.admin-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+
+.admin-pagination button {
+  width: 40px;
+  height: 40px;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid #2f3336;
+  border-radius: 999px;
+  color: #e7e9ea;
+  background: #000;
+  cursor: pointer;
+}
+
+
+.admin-pagination button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+
+.admin-pagination svg {
+  width: 18px;
+  height: 18px;
+}
+
+
+.admin-pagination span {
+  color: #71767b;
+  font-weight: 850;
+}
+
+
+.admin-user-modal {
+  width: min(880px, calc(100vw - 24px));
+  max-height: min(760px, calc(100vh - 32px));
+  overflow: auto;
+}
+
+
+.admin-modal-search {
+  border-radius: 14px;
+}
+
+
+.admin-directory-list {
+  max-height: 440px;
+  overflow: auto;
+  padding-right: 2px;
+}

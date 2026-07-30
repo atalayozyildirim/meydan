@@ -1,0 +1,36 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isAllowedImage() {
+      return request.resource != null
+        && request.resource.size > 0
+        && request.resource.size <= 4 * 1024 * 1024
+        && request.resource.contentType.matches('image/(jpeg|png|webp|gif)');
+    }
+
+    match /uploads/feed/{userId}/{fileId} {
+      allow read: if true;
+      allow create, update: if isOwner(userId) && isAllowedImage();
+      allow delete: if isOwner(userId);
+    }
+
+    match /uploads/{purpose}/{userId}/{fileId} {
+      allow read: if purpose in ['profile', 'landing', 'community'];
+      allow create, update: if purpose in ['profile', 'landing', 'community'] && isOwner(userId) && isAllowedImage();
+      allow delete: if purpose in ['profile', 'landing', 'community'] && isOwner(userId);
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

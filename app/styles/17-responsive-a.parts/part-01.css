@@ -1,0 +1,260 @@
+.wallet-withdraw-alert.rejected {
+  border-color: rgba(244, 63, 94, 0.38);
+  background: rgba(244, 63, 94, 0.09);
+}
+
+
+.wallet-withdraw-alert > svg {
+  width: 38px;
+  height: 38px;
+  padding: 9px;
+  border-radius: 14px;
+  color: #ffd463;
+  background: rgba(255, 212, 99, 0.13);
+}
+
+
+.wallet-withdraw-alert.approved > svg {
+  color: #71ff4c;
+  background: rgba(113, 255, 76, 0.14);
+}
+
+
+.wallet-withdraw-alert.pending > svg {
+  color: #8ecdf8;
+  background: rgba(29, 155, 240, 0.14);
+}
+
+
+.wallet-withdraw-alert.rejected > svg {
+  color: #fb7185;
+  background: rgba(244, 63, 94, 0.14);
+}
+
+
+.creator-alert-trigger {
+  width: 44px;
+  height: 44px;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid rgba(29, 155, 240, 0.55);
+  border-radius: 999px;
+  color: #fff;
+  background: #1d9bf0;
+  box-shadow:
+    0 0 0 5px rgba(29, 155, 240, 0.12),
+    0 12px 26px rgba(29, 155, 240, 0.24);
+  cursor: pointer;
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease;
+}
+
+
+.creator-alert-trigger:hover {
+  transform: translateY(-1px) scale(1.04);
+  box-shadow:
+    0 0 0 7px rgba(29, 155, 240, 0.15),
+    0 16px 30px rgba(29, 155, 240, 0.3);
+}
+
+
+.creator-alert-trigger:disabled {
+  cursor: wait;
+  opacity: 0.62;
+}
+
+
+.creator-alert-trigger svg {
+  width: 22px;
+  height: 22px;
+}
+
+
+.wallet-withdraw-alert span {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+
+.wallet-withdraw-alert strong,
+.wallet-withdraw-alert small {
+  overflow-wrap: anywhere;
+}
+
+
+.wallet-withdraw-alert strong {
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+
+.wallet-withdraw-alert small {
+  color: #b8b8b8;
+  font-size: 0.84rem;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+
+.community-boost-store {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #202327;
+  border-radius: 8px;
+  background: #050505;
+}
+
+
+.community-boost-store.active {
+  border-color: rgba(245, 158, 11, 0.42);
+  background: rgba(245, 158, 11, 0.08);
+}
+
+
+.community-boost-store-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 10px;
+  color: #8ecdf8;
+  background: rgba(29, 155, 240, 0.12);
+}
+
+
+.community-boost-store-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.community-boost-store-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+
+.community-boost-store span:nth-child(2) {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+
+.community-boost-store strong {
+  color: #e7e9ea;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+.community-boost-store small {
+  color: #8f969c;
+  font-size: 0.82rem;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+
+.community-boost-store a {
+  min-height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #2f3336;
+  border-radius: 999px;
+  padding: 0 12px;
+  color: #e7e9ea;
+  background: #000;
+  font-size: 0.82rem;
+  font-weight: 900;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+
+.community-boost-store a:hover {
+  border-color: #8ecdf8;
+  color: #8ecdf8;
+}
+
+
+.withdraw-modal {
+  width: min(560px, 100%);
+}
+
+
+.package-modal {
+  width: min(720px, 100%);
+}
+
+
+.creator-approval-modal {
+  width: min(920px, 100%);
+}
+
+
+.package-modal-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 0;
+}
+
+
+.package-modal .badge-grid {
+  margin-top: 0;
+}
+
+
+.withdraw-modal .withdraw-form {
+  grid-template-columns: 1fr;
+  margin-top: 0;
+}
+
+
+.sponsor-mail {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 12px;
+  padding: 0 16px;
+  border: 1px solid #2f3336;
+  border-radius: 999px;
+  color: #e7e9ea;
+  text-decoration: none;
+  font-weight: 850;
+}
+
+
+.sponsor-mail svg {
+  width: 18px;
+  height: 18px;
+}
+
+
+.report-row strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.report-row strong svg {
+  width: 17px;
+  height: 17px;
+  color: #ff7aa3;
+}
+
+
+.report-match-button {
+  border-color: rgba(255, 95, 143, 0.34);
+  color: #ffd2dc;
+}

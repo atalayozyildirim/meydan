@@ -1,0 +1,233 @@
+.legal-copy h2 {
+  margin: 8px 0 0;
+  font-size: 1rem;
+}
+
+
+.legal-copy p {
+  margin: 0;
+  color: #aab0b5;
+  line-height: 1.5;
+}
+
+
+.legal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+
+.support-card {
+  width: min(820px, calc(100% - 28px));
+}
+
+
+.support-topic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+
+.support-topic-grid article {
+  padding: 14px;
+  border: 1px solid #2f3336;
+  border-radius: 16px;
+  background: #050505;
+}
+
+
+.support-topic-grid h2 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+
+.support-topic-grid p {
+  margin: 0;
+  color: #aab0b5;
+  line-height: 1.45;
+}
+
+
+.auth-button {
+  border-radius: 999px;
+  color: #0f1419;
+  background: #eff3f4;
+}
+
+
+.cookie-consent {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 80;
+  width: min(460px, calc(100vw - 28px));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid #2f3336;
+  border-radius: 18px;
+  color: #e7e9ea;
+  background: rgba(0, 0, 0, 0.92);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.42);
+  backdrop-filter: blur(16px);
+}
+
+
+.cookie-consent strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.96rem;
+}
+
+
+.cookie-consent p {
+  margin: 0;
+  color: #aab0b5;
+  font-size: 0.88rem;
+  line-height: 1.35;
+}
+
+
+.cookie-consent-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+
+.cookie-consent-actions a {
+  color: #8ecdf8;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+
+.cookie-consent-actions button {
+  min-height: 38px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  color: #0f1419;
+  background: #eff3f4;
+  font-weight: 950;
+  cursor: pointer;
+}
+
+
+.primary {
+  border-radius: 999px;
+  color: #fff;
+  background: #1d9bf0;
+  box-shadow: none;
+}
+
+
+@media (max-width: 980px) {
+  .support-topic-grid,
+  .cookie-consent {
+    grid-template-columns: 1fr;
+  }
+
+  .cookie-consent {
+    right: 14px;
+    bottom: 14px;
+  }
+
+  .cookie-consent-actions {
+    justify-content: space-between;
+  }
+  .social-shell:not(.auth-shell) {
+    --app-nav-left: 0px;
+    --app-nav-width: 86px;
+    grid-template-columns: 86px minmax(0, 620px);
+  }
+
+  .social-shell:not(.auth-shell):has(.store-page) {
+    width: min(980px, 100%);
+    grid-template-columns: 86px minmax(0, 1fr);
+  }
+
+  .live-feed-rail {
+    display: none;
+  }
+
+  .social-shell:not(.auth-shell) .app-brand {
+    justify-content: center;
+    padding: 0;
+    font-size: 0;
+  }
+
+  .social-shell:not(.auth-shell) .app-brand::before {
+    content: "e";
+    font-size: 1.4rem;
+  }
+
+  .social-shell:not(.auth-shell) .app-brand span,
+  .studio-shell .app-brand span,
+  .social-shell:not(.auth-shell) .nav-item-label,
+  .studio-shell .nav-item-label {
+    font-size: 0;
+  }
+
+  .social-shell:not(.auth-shell) .app-nav nav a,
+  .studio-shell .app-nav nav a {
+    justify-content: center;
+    padding: 0;
+  }
+
+  .social-shell:not(.auth-shell) .nav-unread-count,
+  .studio-shell .nav-unread-count {
+    position: absolute;
+    top: 8px;
+    right: 14px;
+    min-width: 10px;
+    width: 10px;
+    height: 10px;
+    padding: 0;
+    border-width: 2px;
+    box-shadow: none;
+    font-size: 0;
+  }
+
+  .studio-shell {
+    --app-nav-left: 0px;
+    --app-nav-width: 86px;
+    grid-template-columns: 86px minmax(0, 1fr);
+  }
+
+  .studio-shell .app-brand {
+    justify-content: center;
+    padding: 0;
+    font-size: 0;
+  }
+
+  .studio-shell .app-brand::before {
+    content: "e";
+    font-size: 1.4rem;
+  }
+}
+
+
+@media (min-width: 981px) and (max-width: 1280px) {
+  .social-shell:not(.auth-shell) {
+    --app-nav-left: max(0px, calc((100vw - 880px) / 2));
+    width: min(880px, 100%);
+    grid-template-columns: 260px minmax(0, 620px);
+  }
+
+  .social-shell:not(.auth-shell):has(.store-page) {
+    --app-nav-left: max(0px, calc((100vw - 1180px) / 2));
+    width: min(1180px, 100%);
+    grid-template-columns: 260px minmax(0, 920px);
+  }
+
+  .live-feed-rail {
+    display: none;
+  }
+}

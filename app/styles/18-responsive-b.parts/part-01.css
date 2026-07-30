@@ -1,0 +1,285 @@
+.community-rail-item {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #202327;
+  border-radius: 8px;
+  background: #060708;
+}
+
+
+.community-rail-item.boosted {
+  border-color: rgba(245, 158, 11, 0.46);
+  background: rgba(245, 158, 11, 0.08);
+}
+
+
+.community-rail-badge {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 10px;
+  color: #fff;
+  background: #1d9bf0;
+  font-size: 0.92rem;
+  font-weight: 950;
+}
+
+
+.community-rail-badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.community-rail-copy {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+
+.community-rail-title-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+
+.community-rail-title-row a {
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+
+.community-rail-item strong,
+.community-rail-item small {
+  display: block;
+}
+
+
+.community-rail-item strong {
+  overflow: hidden;
+  color: #e7e9ea;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+.community-rail-title-row a:hover strong {
+  text-decoration: underline;
+}
+
+
+.community-rail-boost {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  flex: 0 0 auto;
+  min-height: 20px;
+  border: 1px solid rgba(245, 158, 11, 0.36);
+  border-radius: 999px;
+  padding: 0 7px;
+  color: #ffcf7a;
+  background: rgba(245, 158, 11, 0.12);
+  font-size: 0.68rem;
+  font-weight: 950;
+}
+
+
+.community-rail-boost svg {
+  width: 11px;
+  height: 11px;
+}
+
+
+.community-rail-item small {
+  color: #71767b;
+  font-size: 0.8rem;
+  font-weight: 850;
+}
+
+
+.community-rail-item p {
+  margin: 2px 0 8px;
+  color: #a8adb2;
+  font-size: 0.86rem;
+  line-height: 1.35;
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+
+.community-rail-item button,
+.community-rail-login-link {
+  width: 100%;
+  min-height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12px;
+  border: 1px solid #2f3336;
+  border-radius: 999px;
+  color: #e7e9ea;
+  background: #000;
+  font-size: 0.82rem;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+
+.community-rail-item button:not(:disabled):hover,
+.community-rail-login-link:hover {
+  border-color: #8ecdf8;
+  color: #8ecdf8;
+}
+
+
+.community-rail-item button.joined {
+  color: #8ecdf8;
+  border-color: rgba(142, 205, 248, 0.38);
+  background: rgba(29, 155, 240, 0.12);
+}
+
+
+.social-shell:not(.auth-shell) .app-nav,
+.studio-shell .app-nav {
+  grid-column: 1;
+  position: fixed;
+  top: 0;
+  left: var(--app-nav-left, 0);
+  width: var(--app-nav-width, 260px);
+  align-self: start;
+  height: 100dvh;
+  max-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 18px;
+  margin: 0;
+  padding: 18px 16px;
+  border: 0;
+  border-right: 1px solid #2f3336;
+  border-radius: 0;
+  background: #000;
+  backdrop-filter: none;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  min-width: 0;
+}
+
+
+.social-shell:not(.auth-shell) .app-brand,
+.studio-shell .app-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 48px;
+  padding: 0 14px;
+  border-radius: 999px;
+  color: #e7e9ea;
+  font-size: 1.4rem;
+}
+
+
+.social-shell:not(.auth-shell) .app-brand span,
+.studio-shell .app-brand span {
+  margin-left: 8px;
+}
+
+
+.social-shell:not(.auth-shell) .app-nav nav,
+.studio-shell .app-nav nav {
+  display: grid;
+  gap: 8px;
+  justify-content: stretch;
+  overflow: visible;
+}
+
+
+.social-shell:not(.auth-shell) .app-nav nav a,
+.studio-shell .app-nav nav a {
+  position: relative;
+  min-height: 50px;
+  justify-content: flex-start;
+  padding: 0 14px;
+  border-radius: 999px;
+  color: #e7e9ea;
+  background: transparent;
+  font-size: 1.05rem;
+  font-weight: 750;
+  width: 100%;
+}
+
+
+.social-shell:not(.auth-shell) .nav-item-label,
+.studio-shell .nav-item-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+.social-shell:not(.auth-shell) .app-nav nav a:hover,
+.studio-shell .app-nav nav a:hover,
+.social-shell:not(.auth-shell) .nav-logout:hover,
+.studio-shell .nav-logout:hover,
+.social-shell:not(.auth-shell) .tool-button:hover,
+.social-shell:not(.auth-shell) .post-stats button:hover,
+.social-shell:not(.auth-shell) .post-stats a:hover {
+  background: #181818;
+}
+
+
+.social-shell:not(.auth-shell) .app-nav nav a.active,
+.studio-shell .app-nav nav a.active {
+  color: #fff;
+  background: transparent;
+  font-weight: 950;
+}
+
+
+.social-shell:not(.auth-shell) .nav-unread-count,
+.studio-shell .nav-unread-count {
+  min-width: 22px;
+  height: 22px;
+  display: inline-grid;
+  place-items: center;
+  margin-left: auto;
+  padding: 0 7px;
+  border: 2px solid #000;
+  border-radius: 999px;
+  color: #fff;
+  background: linear-gradient(135deg, #ff3040, #e11124);
+  box-shadow: 0 4px 14px rgba(244, 33, 46, 0.32);
+  font-size: 0.72rem;
+  font-weight: 950;
+  line-height: 1;
+}
+
+
+.social-shell:not(.auth-shell) .app-nav svg,
+.studio-shell .app-nav svg {
+  width: 24px;
+  height: 24px;
+}
+
+
+.social-shell:not(.auth-shell) .nav-logout,
+.studio-shell .nav-logout {
+  width: 50px;
+  height: 50px;
+  margin-top: auto;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+}

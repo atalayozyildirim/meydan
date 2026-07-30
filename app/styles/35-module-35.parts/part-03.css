@@ -1,0 +1,39 @@
+.community-post-delete:hover {
+  background: rgba(239, 68, 68, 0.12);
+  color: #ef4444;
+}
+
+
+.community-post-body {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.5;
+  margin-top: 4px;
+  word-break: break-word;
+}
+
+
+.community-post-image {
+  margin-top: 10px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  max-width: 100%;
+  max-height: 360px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+
+.community-post-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+
+.community-post-footer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 10px;
+}

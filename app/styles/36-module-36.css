@@ -1,0 +1,129 @@
+.community-post-reaction {
+  background: transparent;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+
+.community-post-reaction:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+}
+
+
+.community-post-reaction.active {
+  color: #ff5f8f;
+}
+
+
+.community-join-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.015);
+  border: 1px dashed rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  margin: 20px;
+}
+
+
+.community-join-placeholder p {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.92rem;
+  margin: 0;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+
+.not-found-page {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 32px 18px;
+  color: #f7f9f9;
+  background:
+    linear-gradient(180deg, rgba(29, 155, 240, 0.08), transparent 34%),
+    #000;
+}
+
+
+.not-found-panel {
+  width: min(100%, 520px);
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+
+.not-found-lottie {
+  width: min(62vw, 220px);
+  height: min(62vw, 220px);
+}
+
+
+.not-found-code {
+  margin: 0;
+  color: #1d9bf0;
+  font-size: 0.82rem;
+  font-weight: 950;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+
+.not-found-panel h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 6vw, 4.6rem);
+  line-height: 0.94;
+}
+
+
+.not-found-panel .copy {
+  max-width: 36rem;
+  margin: 0;
+  color: #8b98a5;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+
+.not-found-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+
+@media (max-width: 720px) {
+  .studio-community-photo-row {
+    grid-template-columns: 1fr;
+  }
+
+  .community-profile-header {
+    align-items: flex-start;
+  }
+
+  .community-profile-actions {
+    max-width: 58%;
+  }
+
+  .community-action-btn {
+    padding-inline: 14px;
+  }
+}

@@ -1,0 +1,282 @@
+@media (max-width: 720px) {
+.landing-hero {
+    min-height: 680px;
+    background:
+      linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.82) 0%,
+        rgba(0, 0, 0, 0.7) 48%,
+        #000 100%
+      ),
+      url("/landing-summer-bg.png");
+    background-position: center;
+    background-size: cover;
+  }
+
+  .landing-nav {
+    align-items: flex-start;
+  }
+
+  .landing-nav > div {
+    justify-content: flex-end;
+  }
+
+  .landing-purpose-grid,
+  .landing-feature-grid,
+  .landing-split,
+  .landing-signal-panel,
+  .landing-legal-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .landing-legal-strip {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .landing-purpose-grid article,
+  .landing-feature-grid article {
+    min-height: 0;
+  }
+
+  .landing-hero-copy h1 {
+    font-size: clamp(3.6rem, 22vw, 5.2rem);
+  }
+
+  .social-shell:not(.auth-shell),
+  .studio-shell {
+    display: block;
+    padding-bottom: 66px;
+  }
+
+  .store-page {
+    width: 100%;
+  }
+
+  .social-shell:not(.auth-shell) .app-nav,
+  .studio-shell .app-nav {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 50;
+    height: 66px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 0 8px;
+    border-top: 1px solid #2f3336;
+    border-right: 0;
+  }
+
+  .social-shell:not(.auth-shell) .app-brand {
+    display: none;
+  }
+
+  .social-shell:not(.auth-shell) .app-nav nav,
+  .studio-shell .app-nav nav {
+    display: flex;
+    justify-content: space-around;
+    gap: 0;
+    overflow-x: auto;
+  }
+
+  .social-shell:not(.auth-shell) .app-nav nav a,
+  .studio-shell .app-nav nav a {
+    min-width: 48px;
+    min-height: 58px;
+    width: auto;
+  }
+
+  .social-shell:not(.auth-shell) .nav-unread-count,
+  .studio-shell .nav-unread-count {
+    top: 8px;
+    right: 8px;
+  }
+
+  .social-shell:not(.auth-shell) .nav-logout,
+  .studio-shell .nav-logout {
+    width: 48px;
+    height: 58px;
+    margin: 0;
+  }
+
+  .feed-page,
+  .test-page,
+  .profile-page,
+  .admin-page,
+  .creator-page,
+  .kick-links-page,
+  .notifications-page,
+  .sponsorship-page {
+    min-height: calc(100dvh - 66px);
+    border-inline: 0;
+  }
+
+  .profile-cover {
+    height: 138px;
+  }
+
+  .profile-summary {
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 12px;
+    padding-inline: 14px;
+  }
+
+  .love-profile-welcome,
+  .public-love-profile {
+    position: relative;
+    top: auto;
+    right: auto;
+    grid-column: 1 / -1;
+    width: 100%;
+    margin-top: -48px;
+  }
+
+  .profile-summary .profile-avatar {
+    width: 88px;
+    height: 88px;
+    margin-top: -44px;
+    font-size: 2.3rem;
+  }
+
+  .profile-stats-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .public-profile-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-stats-strip article {
+    border-right: 0;
+    border-bottom: 1px solid #16181c;
+  }
+
+  .public-profile-stats article,
+  .public-profile-stats article:nth-child(2n),
+  .social-shell:not(.auth-shell) .public-profile-stats article,
+  .social-shell:not(.auth-shell) .public-profile-stats article:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .profile-stats-strip article:last-child {
+    border-bottom: 0;
+  }
+
+  .following-summary,
+  .following-card {
+    grid-template-columns: 1fr;
+    justify-items: stretch;
+  }
+
+  .following-summary .outline-pill,
+  .following-card-actions {
+    justify-self: stretch;
+  }
+
+  .following-card-actions {
+    justify-items: stretch;
+  }
+
+  .following-card-actions .profile-chip-row {
+    justify-content: flex-start;
+  }
+
+  .admin-section-head,
+  .admin-user-row {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-overview article {
+    border-right: 0;
+    border-bottom: 1px solid #2f3336;
+  }
+
+  .admin-overview article:last-child {
+    border-bottom: 0;
+  }
+
+  .admin-actions {
+    justify-content: stretch;
+  }
+
+  .admin-badge-form {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-store-boost,
+  .admin-store-form {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-store-package-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-user-row .admin-select,
+  .admin-user-row .admin-actions button {
+    flex: 1 1 100%;
+  }
+
+  .admin-pagination {
+    justify-content: center;
+  }
+
+  .feed-alert {
+    grid-template-columns: 34px minmax(0, 1fr);
+  }
+
+  .feed-alert button {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+  .report-modal {
+    padding: 16px;
+  }
+
+  .report-modal-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .report-modal-actions button {
+    width: 100%;
+  }
+
+  .profile-action-panel,
+  .profile-form-grid,
+  .creator-landing-panel,
+  .wallet-console,
+  .wallet-ledger,
+  .admin-log-grid,
+  .creator-setup-band,
+  .creator-setup-form,
+  .creator-metric-strip,
+  .creator-tool-row,
+  .creator-api-band,
+  .creator-metric-grid,
+  .creator-grid,
+  .creator-tool-grid,
+  .creator-module-grid,
+  .creator-settings-grid,
+  .kick-link-grid,
+  .wallet-store-actions,
+  .token-package-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wallet-card {
+    min-height: 220px;
+  }
+
+  .creator-grid .creator-panel:first-child,
+  .creator-metric-strip article,
+  .creator-tool-row article,
+  .creator-metric-grid article {
+    border-right: 0;
+  }
+}

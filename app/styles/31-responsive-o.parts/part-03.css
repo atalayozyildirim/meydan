@@ -1,0 +1,28 @@
+.language-switcher button.active {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
+
+
+.studio-connection-gate {
+  min-height: min(720px, calc(100vh - 92px));
+  display: grid;
+  place-items: center;
+  padding: 32px 16px;
+}
+
+
+.studio-connection-gate-card {
+  width: min(620px, 100%);
+  padding: clamp(24px, 4vw, 40px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.075),
+      rgba(255, 255, 255, 0.025)
+    ),
+    rgba(7, 9, 12, 0.92);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.34);
+}

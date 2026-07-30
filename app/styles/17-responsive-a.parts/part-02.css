@@ -1,0 +1,273 @@
+@media (max-width: 720px) {
+  .social-shell {
+    padding: 0;
+  }
+
+  .app-nav {
+    top: 0;
+    grid-template-columns: 1fr auto;
+    margin: 0;
+    border-radius: 0;
+    border-inline: 0;
+  }
+
+  .app-brand {
+    display: none;
+  }
+
+  .app-nav nav {
+    justify-content: flex-start;
+    overflow-x: auto;
+  }
+
+  .app-nav nav a {
+    min-width: 44px;
+    padding: 0 10px;
+    font-size: 0.82rem;
+  }
+
+  .feed-page,
+  .test-page,
+  .profile-page,
+  .notifications-page {
+    padding: 16px;
+  }
+
+  .feed-title {
+    align-items: flex-start;
+  }
+
+  .profile-grid,
+  .feed-actions-row,
+  .badge-grid,
+  .wallet-store-actions,
+  .profile-form-grid,
+  .token-package-grid,
+  .profile-action-panel,
+  .creator-landing-panel,
+  .community-boost-store,
+  .admin-row {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-actions {
+    justify-content: stretch;
+  }
+
+  .admin-actions button {
+    flex: 1 1 auto;
+  }
+}
+
+body:has(.social-shell) {
+  background: #000;
+}
+
+
+.social-shell:not(.auth-shell) {
+  --app-nav-left: max(0px, calc((100vw - 1180px) / 2));
+  --app-nav-width: 260px;
+  width: min(1180px, 100%);
+  display: grid;
+  grid-template-columns: 260px minmax(0, 620px) minmax(220px, 320px);
+  align-items: start;
+  justify-content: center;
+  gap: 0;
+  padding: 0;
+  color: #e7e9ea;
+}
+
+
+.social-shell:not(.auth-shell):has(.store-page) {
+  width: min(1180px, 100%);
+  grid-template-columns: 260px minmax(0, 920px);
+}
+
+
+.store-page {
+  grid-column: 2;
+  width: min(920px, 100%);
+}
+
+
+.live-feed-rail {
+  grid-column: 3;
+  position: sticky;
+  top: 16px;
+  display: grid;
+  gap: 12px;
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  margin: 16px 0 0 24px;
+  padding: 16px;
+  border: 1px solid #2f3336;
+  border-radius: 16px;
+  color: #e7e9ea;
+  background: #000;
+}
+
+
+.live-feed-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+
+.live-feed-head h2 {
+  margin: 0;
+  font-size: 1.18rem;
+  line-height: 1.1;
+}
+
+
+.live-feed-state {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: #71767b;
+  background: #080808;
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+
+
+.live-feed-state.live {
+  color: #8ecdf8;
+  background: rgba(29, 155, 240, 0.12);
+}
+
+
+.live-feed-state svg {
+  width: 15px;
+  height: 15px;
+}
+
+
+.live-feed-list {
+  display: grid;
+  gap: 4px;
+}
+
+
+.live-feed-item {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  gap: 10px;
+  padding: 10px 0;
+  border-top: 1px solid #16181c;
+  color: inherit;
+  text-decoration: none;
+}
+
+
+.live-feed-item:hover p {
+  text-decoration: underline;
+}
+
+
+.live-feed-avatar {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 999px;
+  color: #fff;
+  background: #1d9bf0;
+  font-weight: 950;
+}
+
+
+.live-feed-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.live-feed-item strong,
+.live-feed-item small {
+  display: block;
+}
+
+
+.live-feed-item strong {
+  overflow: hidden;
+  color: #e7e9ea;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+.live-feed-item small,
+.live-feed-empty {
+  color: #71767b;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+
+.live-feed-item p {
+  display: -webkit-box;
+  margin: 5px 0 8px;
+  overflow: hidden;
+  color: #e7e9ea;
+  line-height: 1.35;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+
+.live-feed-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: #71767b;
+  font-size: 0.8rem;
+  font-weight: 850;
+}
+
+
+.live-feed-metrics span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+
+.live-feed-metrics svg {
+  width: 14px;
+  height: 14px;
+}
+
+
+.live-feed-empty {
+  margin: 0;
+  padding-top: 10px;
+  border-top: 1px solid #16181c;
+}
+
+
+.community-rail {
+  display: grid;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid #2f3336;
+}
+
+
+.community-rail-head > svg {
+  width: 22px;
+  height: 22px;
+  color: #8ecdf8;
+}
+
+
+.community-rail-list {
+  display: grid;
+  gap: 8px;
+}

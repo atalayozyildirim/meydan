@@ -1,0 +1,248 @@
+.creator-phone-otp p.success {
+  color: #a8ff8a;
+}
+
+
+.fire-lottie {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  display: inline-block;
+  flex: 0 0 auto;
+  animation: fireLottieBob 900ms ease-in-out infinite;
+}
+
+
+.fire-lottie-glow,
+.fire-lottie-flame,
+.fire-lottie-core {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  display: block;
+  transform-origin: 50% 82%;
+}
+
+
+.fire-lottie-glow {
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  background: radial-gradient(
+    circle,
+    rgba(255, 190, 50, 0.38),
+    transparent 64%
+  );
+  animation: fireLottieGlow 700ms ease-in-out infinite;
+}
+
+
+.fire-lottie-flame {
+  width: 21px;
+  height: 26px;
+  border-radius: 70% 20% 62% 34%;
+  background: linear-gradient(160deg, #ffe66d 0%, #ff8a1d 48%, #ef2547 100%);
+  box-shadow: 0 0 18px rgba(255, 110, 24, 0.85);
+  transform: rotate(-12deg);
+  animation: fireLottieFlicker 520ms ease-in-out infinite alternate;
+}
+
+
+.fire-lottie-flame-back {
+  width: 17px;
+  height: 22px;
+  background: linear-gradient(160deg, #ffbe3d 0%, #ff5b19 54%, #c9153f 100%);
+  opacity: 0.72;
+  transform: translate(5px, 3px) rotate(18deg);
+  animation-delay: 120ms;
+}
+
+
+.fire-lottie-core {
+  width: 9px;
+  height: 14px;
+  bottom: 3px;
+  border-radius: 70% 22% 58% 36%;
+  background: linear-gradient(180deg, #fff7b0 0%, #ffd447 100%);
+  transform: rotate(9deg);
+  animation: fireLottieCore 460ms ease-in-out infinite alternate;
+}
+
+
+@keyframes fireLottieBob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2px);
+  }
+}
+
+
+@keyframes fireLottieGlow {
+  0%,
+  100% {
+    transform: scale(0.88);
+    opacity: 0.62;
+  }
+  50% {
+    transform: scale(1.18);
+    opacity: 1;
+  }
+}
+
+
+@keyframes fireLottieFlicker {
+  from {
+    transform: translateY(2px) scale(0.9) rotate(-16deg);
+  }
+  to {
+    transform: translateY(-2px) scale(1.08) rotate(-4deg);
+  }
+}
+
+
+@keyframes fireLottieCore {
+  from {
+    transform: translateY(2px) scale(0.75) rotate(2deg);
+    opacity: 0.78;
+  }
+  to {
+    transform: translateY(-1px) scale(1.05) rotate(12deg);
+    opacity: 1;
+  }
+}
+
+
+.sponsor-panel-compact {
+  padding-block: 16px;
+}
+
+
+.identity-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+
+.identity-form input {
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid #2f3336;
+  border-radius: 8px;
+  outline: 0;
+  color: #e7e9ea;
+  background: #000;
+  font-weight: 800;
+}
+
+
+.identity-form button {
+  white-space: nowrap;
+}
+
+
+.token-package-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 0;
+}
+
+
+.token-package-card {
+  min-width: 0;
+  display: grid;
+  gap: 6px;
+  justify-items: start;
+  min-height: 104px;
+  padding: 12px;
+  border: 1px solid #2f3336;
+  border-radius: 8px;
+  color: #e7e9ea;
+  background: #050505;
+  text-align: left;
+  cursor: pointer;
+}
+
+
+.token-package-card:hover {
+  background: #101010;
+}
+
+
+.token-package-card:disabled {
+  cursor: wait;
+  opacity: 0.72;
+}
+
+
+.token-package-card span,
+.token-package-card small {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+
+.token-package-card span {
+  color: #8ecdf8;
+  font-size: 0.86rem;
+  font-weight: 900;
+}
+
+
+.token-package-card strong {
+  font-size: 1.08rem;
+}
+
+
+.token-package-card small {
+  color: #71767b;
+  font-weight: 850;
+}
+
+
+.token-package-card svg {
+  width: 16px;
+  height: 16px;
+}
+
+
+.wallet-status {
+  margin: 0;
+  padding: 12px 18px;
+  border-bottom: 1px solid #2f3336;
+  color: #8ecdf8;
+  background: rgba(29, 155, 240, 0.1);
+  font-weight: 850;
+}
+
+
+.wallet-withdraw-alert {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid rgba(255, 212, 99, 0.42);
+  border-radius: 16px;
+  color: #e7e9ea;
+  background: rgba(255, 212, 99, 0.09);
+}
+
+
+.wallet-withdraw-alert.approved {
+  border-color: rgba(113, 255, 76, 0.38);
+  background: rgba(113, 255, 76, 0.09);
+}
+
+
+.wallet-withdraw-alert.pending {
+  border-color: rgba(29, 155, 240, 0.38);
+  background: rgba(29, 155, 240, 0.09);
+}

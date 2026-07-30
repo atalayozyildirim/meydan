@@ -1,0 +1,249 @@
+.community-profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: -44px;
+  margin-bottom: 14px;
+}
+
+
+.community-profile-avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 20px;
+  background: #1d9bf0;
+  border: 4px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 900;
+  font-size: 2.2rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+
+
+.community-profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.community-action-btn {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: #eff3f4;
+  color: #0f1419;
+  border: 1px solid transparent;
+  font-weight: 850;
+  font-size: 0.9rem;
+  padding: 0 18px;
+  border-radius: 99px;
+  cursor: pointer;
+  box-shadow: none;
+  transition: opacity 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+
+.community-action-btn:hover {
+  opacity: 0.9;
+}
+
+
+.community-action-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+
+.community-action-btn.secondary {
+  color: #e7e9ea;
+  border-color: #2f3336;
+  background: #050505;
+}
+
+
+.community-action-btn.danger {
+  color: #ffb4b4;
+  border-color: rgba(239, 68, 68, 0.45);
+  background: rgba(239, 68, 68, 0.12);
+}
+
+
+.community-action-btn.danger:hover {
+  opacity: 1;
+  background: rgba(239, 68, 68, 0.18);
+}
+
+
+.community-action-btn.joined {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: none;
+}
+
+
+.community-action-btn.joined:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+
+.community-profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+
+.community-photo-error {
+  margin: 0 0 12px;
+  color: #fca5a5;
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+
+.community-profile-name {
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: #fff;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.community-profile-creator {
+  font-size: 0.86rem;
+  color: #8ecdf8;
+  margin-top: 4px;
+  font-weight: 600;
+}
+
+
+.community-profile-boosted {
+  width: fit-content;
+  margin-top: 8px;
+  border: 1px solid rgba(245, 158, 11, 0.36);
+  border-radius: 999px;
+  padding: 4px 9px;
+  color: #ffcf7a;
+  background: rgba(245, 158, 11, 0.1);
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+
+
+.community-profile-desc {
+  font-size: 0.94rem;
+  color: rgba(255, 255, 255, 0.75);
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+
+.community-profile-stats {
+  display: flex;
+  gap: 16px;
+  margin-top: 14px;
+  font-size: 0.86rem;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+
+.community-profile-stats strong {
+  color: #fff;
+  font-weight: 700;
+}
+
+
+/* Discovery Card Styling */
+.community-discover-list {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.community-discover-card {
+  padding: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 16px;
+  transition: background 0.2s ease;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+
+.community-discover-card.boosted {
+  background: rgba(245, 158, 11, 0.06);
+}
+
+
+.community-discover-card:hover {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+
+.community-card-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: #1d9bf0;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 1.4rem;
+  box-shadow: none;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+
+.community-card-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.community-card-content {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+
+.community-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+
+.community-card-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+
+.community-card-title-row .community-card-name {
+  min-width: 0;
+}

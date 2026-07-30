@@ -1,0 +1,241 @@
+.badge-card span {
+  color: #fff3d6;
+  font-weight: 950;
+}
+
+.badge-card.gold {
+  border-color: rgba(255, 243, 214, 0.34);
+}
+
+.badge-card.mint {
+  border-color: rgba(74, 214, 196, 0.34);
+}
+
+.badge-card.rose {
+  border-color: rgba(255, 95, 143, 0.34);
+}
+
+.badge-card button,
+.admin-actions button {
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border-radius: 13px;
+  color: #120b16;
+  background: #fff3d6;
+  font-weight: 950;
+  cursor: pointer;
+}
+
+.badge-card button:disabled {
+  cursor: not-allowed;
+  opacity: 0.58;
+}
+
+.admin-page,
+.sponsorship-page {
+  display: grid;
+  gap: 16px;
+}
+
+.admin-overview {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid #2f3336;
+  border-radius: 0;
+  background: #000;
+}
+
+.admin-overview article {
+  min-width: 0;
+  display: grid;
+  gap: 6px;
+  padding: 16px;
+  border-right: 1px solid #2f3336;
+}
+
+.admin-overview article:last-child {
+  border-right: 0;
+}
+
+.admin-overview span {
+  color: #71767b;
+  font-size: 0.82rem;
+  font-weight: 900;
+}
+
+.admin-overview strong {
+  color: #e7e9ea;
+  font-size: clamp(1.7rem, 4vw, 2.6rem);
+  line-height: 1;
+}
+
+.admin-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 16px;
+}
+
+.admin-tabs button,
+.admin-contact-link {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 14px;
+  border: 1px solid #2f3336;
+  border-radius: 999px;
+  color: #e7e9ea;
+  background: #000;
+  font-weight: 900;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.admin-tabs button.active {
+  color: #061513;
+  border-color: rgba(74, 214, 196, 0.6);
+  background: #4ad6c4;
+}
+
+.admin-tabs svg,
+.admin-contact-link svg {
+  width: 17px;
+  height: 17px;
+}
+
+.admin-list {
+  display: grid;
+  gap: 10px;
+}
+
+.admin-section-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 320px);
+  align-items: center;
+  gap: 14px;
+}
+
+.admin-section-head p {
+  margin: 6px 0 0;
+  color: #71767b;
+}
+
+.admin-status {
+  margin: 0;
+  padding: 10px 16px;
+  border-bottom: 1px solid #2f3336;
+  color: #c9fff5;
+  background: rgba(74, 214, 196, 0.1);
+  font-weight: 850;
+}
+
+.admin-badge-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(150px, 190px) auto;
+  gap: 10px;
+}
+
+.admin-badge-form input {
+  min-width: 0;
+  min-height: 42px;
+  padding: 0 14px;
+  border: 1px solid #2f3336;
+  border-radius: 13px;
+  outline: 0;
+  color: #e7e9ea;
+  background: #000;
+  font-weight: 850;
+}
+
+.admin-badge-form input::placeholder {
+  color: #71767b;
+}
+
+.admin-badge-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.admin-badge-list .badge-label-chip {
+  max-width: min(100%, 320px);
+}
+
+.admin-config-badge-picker {
+  display: grid;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.admin-config-badge-picker > div:first-child span {
+  color: #e7e9ea;
+  font-weight: 900;
+}
+
+.admin-config-badge-picker > div:first-child p {
+  margin: 4px 0 0;
+  color: #71767b;
+  font-size: 0.84rem;
+  font-weight: 750;
+}
+
+.admin-config-badge-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.admin-config-badge-grid .badge-label-chip {
+  position: relative;
+  cursor: pointer;
+  opacity: 0.5;
+}
+
+.admin-config-badge-grid .badge-label-chip.selected {
+  opacity: 1;
+  box-shadow: 0 0 0 2px rgba(231, 233, 234, 0.18);
+}
+
+.admin-config-badge-grid input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.admin-store-boost,
+.admin-store-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.admin-store-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.admin-store-package {
+  display: grid;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid #2f3336;
+  border-radius: 16px;
+  background: #050505;
+}
+
+.admin-store-package-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.admin-store-package-head h3 {
+  margin: 0;
+  color: #e7e9ea;
+}

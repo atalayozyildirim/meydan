@@ -1,0 +1,285 @@
+.match-shell .match-feedback {
+  grid-area: feedback;
+}
+
+.match-shell .profile-card {
+  grid-area: profile;
+}
+
+.match-shell .special-match-card {
+  grid-area: special;
+}
+
+.match-shell .decision-panel {
+  grid-area: decision;
+}
+
+.match-shell .online-users-panel {
+  grid-area: online;
+}
+
+.match-shell .chat {
+  grid-area: chat;
+}
+
+.match-shell .action-row {
+  grid-area: actions;
+}
+
+.match-shell .match-feedback,
+.match-shell .profile-card,
+.match-shell .special-match-card,
+.match-shell .decision-panel,
+.match-shell .online-users-panel,
+.match-shell .chat {
+  border: 1px solid var(--match-line);
+  border-radius: 8px;
+  background: var(--match-panel);
+  backdrop-filter: none;
+  box-shadow: none;
+}
+
+.match-shell .match-header:hover,
+.match-shell .match-feedback:hover,
+.match-shell .profile-card:hover,
+.match-shell .special-match-card:hover,
+.match-shell .decision-panel:hover,
+.match-shell .online-users-panel:hover,
+.match-shell .chat:hover,
+.match-shell .own-avatar-preview:hover,
+.match-shell .composer:hover,
+.match-shell .feed-post:hover,
+.match-shell .feed-side-card:hover,
+.match-shell .feed-warning:hover,
+.match-shell .feed-empty:hover {
+  transform: translateY(-2px);
+  border-color: rgba(245, 245, 244, 0.5);
+  background: rgba(5, 8, 9, 0.93);
+  box-shadow:
+    0 18px 48px rgba(0, 0, 0, 0.28),
+    0 0 22px rgba(245, 245, 244, 0.06);
+}
+
+.match-shell .match-feedback {
+  padding: 14px;
+}
+
+.match-shell .match-feedback.found {
+  border-color: rgba(67, 217, 255, 0.38);
+  background: linear-gradient(135deg, rgba(4, 17, 31, 0.9), rgba(67, 217, 255, 0.08));
+}
+
+.match-shell .loading-ring {
+  border-color: rgba(255, 255, 255, 0.14);
+  border-top-color: var(--match-accent);
+}
+
+.match-shell .profile-card {
+  min-height: 190px;
+  grid-template-columns: 72px minmax(0, 1fr) auto;
+  padding: 16px;
+}
+
+.match-shell .avatar,
+.match-shell .avatar.small,
+.match-shell .online-user-avatar {
+  border-radius: 8px;
+  color: #060606;
+  background: linear-gradient(135deg, #f5f5f4, #ffe2a8 54%, #bff3ff);
+  aspect-ratio: 1 / 1;
+  flex: 0 0 auto;
+  overflow: hidden;
+}
+
+.match-shell .avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 24px;
+}
+
+.match-shell .avatar img,
+.match-shell .online-user-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.match-shell .compatibility {
+  min-width: 74px;
+  padding: 10px;
+  border: 1px solid rgba(255, 95, 122, 0.36);
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(255, 179, 71, 0.1), rgba(255, 95, 122, 0.1));
+}
+
+.match-shell .compatibility span {
+  color: var(--match-accent);
+}
+
+.match-shell .decision-panel,
+.match-shell .online-users-panel,
+.match-shell .special-match-card {
+  padding: 14px;
+}
+
+.match-shell .decision-actions {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.match-shell .follow-toggle,
+.match-shell .fire-send-button {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+.match-shell .fire-send-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-color: rgba(255, 179, 71, 0.42);
+  color: #ffd48e;
+  background: rgba(255, 179, 71, 0.08);
+}
+
+.match-shell .fire-send-button svg {
+  width: 18px;
+  height: 18px;
+  color: var(--match-accent);
+}
+
+.match-shell .fire-send-button:hover:not(:disabled) {
+  color: #150e05;
+  border-color: rgba(255, 179, 71, 0.7);
+  background: linear-gradient(135deg, #ffe2a8, var(--match-accent));
+}
+
+.match-shell .match-action-status {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 9px 10px;
+  border: 1px solid rgba(245, 245, 244, 0.24);
+  border-radius: 8px;
+  color: #f5f5f4;
+  background: rgba(245, 245, 244, 0.07);
+  font-size: 0.9rem;
+}
+
+.match-shell .match-fire-panel {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid rgba(255, 179, 71, 0.32);
+  border-radius: 8px;
+  background: rgba(255, 179, 71, 0.07);
+}
+
+.match-shell .match-fire-panel button {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid rgba(255, 179, 71, 0.3);
+  border-radius: 8px;
+  color: #ffd48e;
+  background: rgba(5, 7, 7, 0.9);
+  font-weight: 900;
+}
+
+.match-shell .match-fire-panel button:hover:not(:disabled) {
+  color: #150e05;
+  background: linear-gradient(135deg, #ffe2a8, var(--match-accent));
+}
+
+.match-shell .match-fire-panel svg {
+  width: 15px;
+  height: 15px;
+}
+
+.match-shell .chat {
+  min-height: 320px;
+  padding: 14px;
+}
+
+.match-shell .chat.locked {
+  min-height: 112px;
+  max-height: 160px;
+  align-content: center;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px), var(--match-panel);
+  background-size: 36px 36px;
+}
+
+.match-shell .bubble {
+  border-radius: 8px;
+}
+
+.match-shell .theirs {
+  background: #101416;
+}
+
+.match-shell .yours {
+  color: #060606;
+  background: linear-gradient(135deg, #f5f5f4, var(--match-mint));
+}
+
+.match-shell .bubble .bubble-text {
+  margin: 8px 0 0;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.match-shell .yours .bubble-text,
+.match-shell .yours .bubble-head strong,
+.match-shell .yours .message-meta {
+  color: #071012;
+}
+
+.match-shell .theirs .bubble-head strong {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.match-shell .theirs .message-meta {
+  color: rgba(255, 255, 255, 0.56);
+}
+
+.match-shell .message-box {
+  border: 1px solid var(--match-line);
+  border-radius: 8px;
+  background: #050707;
+}
+
+.match-shell .message-box button {
+  border-radius: 8px;
+  color: #060606;
+  background: var(--match-accent);
+}
+
+.match-shell .action-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--match-line);
+  border-radius: 8px;
+  background: rgba(3, 5, 6, 0.82);
+}
+
+.match-shell .action-row > .ghost {
+  min-height: 44px;
+  flex: 0 1 auto;
+}
+
+.match-shell .feed-screen {
+  z-index: 1;
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: 18px;
+}

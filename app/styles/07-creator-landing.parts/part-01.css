@@ -1,0 +1,296 @@
+.gif-modal-search input {
+  width: 100%;
+  min-height: 42px;
+  border: 0;
+  outline: 0;
+  color: #e7e9ea;
+  background: transparent;
+  font-weight: 850;
+}
+
+
+.gif-modal-categories {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 0 18px 12px;
+}
+
+
+.gif-modal-categories button {
+  flex: 0 0 auto;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid #2f3336;
+  border-radius: 999px;
+  color: #a8adb2;
+  background: #000;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+
+.gif-modal-categories button.active,
+.gif-modal-categories button:hover {
+  color: #050606;
+  border-color: #8ecdf8;
+  background: #8ecdf8;
+}
+
+
+.gif-modal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  grid-auto-rows: 128px;
+  gap: 10px;
+  min-height: 0;
+  overflow: auto;
+  padding: 0 18px 18px;
+}
+
+
+.gif-modal-grid > button:not(.gif-modal-more) {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #202427;
+  border-radius: 8px;
+  background: #000;
+  cursor: pointer;
+}
+
+
+.gif-modal-grid > button:not(.gif-modal-more):nth-child(5n + 2),
+.gif-modal-grid > button:not(.gif-modal-more):nth-child(7n + 4) {
+  grid-row: span 2;
+}
+
+
+.gif-modal-grid img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+
+.gif-modal-grid > button:not(.gif-modal-more).selected {
+  border-color: #53fc18;
+  box-shadow: 0 0 0 2px rgba(83, 252, 24, 0.26);
+}
+
+
+.gif-modal-grid span {
+  position: absolute;
+  left: 7px;
+  right: 7px;
+  bottom: 7px;
+  overflow: hidden;
+  padding: 6px 8px;
+  border-radius: 6px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.68);
+  font-size: 0.72rem;
+  font-weight: 900;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+.gif-modal-status,
+.gif-modal-more {
+  grid-column: 1 / -1;
+  justify-self: center;
+}
+
+
+.gif-modal-status {
+  margin: 16px 0;
+  color: #a8adb2;
+  font-weight: 850;
+}
+
+
+.gif-modal-status.error {
+  color: #ff8a95;
+}
+
+
+.gif-modal-more {
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid #2f3336;
+  border-radius: 999px;
+  color: #e7e9ea;
+  background: #111518;
+  font-weight: 950;
+  cursor: pointer;
+}
+
+
+.selected-gif-row {
+  display: grid;
+  grid-template-columns: 120px auto;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.selected-gif-row img {
+  width: 120px;
+  height: 80px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #050505;
+}
+
+
+.selected-gif-row button {
+  width: fit-content;
+  min-height: 34px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 10px;
+  border-radius: 999px;
+  color: #e7e9ea;
+  background: rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+}
+
+
+.selected-gif-row svg {
+  width: 16px;
+  height: 16px;
+}
+
+
+.composer-hint {
+  margin: 0;
+  color: #f4a9a8;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+
+.post-image-link {
+  display: block;
+  margin: 10px 0 12px;
+}
+
+
+.post-image {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #050505;
+}
+
+
+.tool-button {
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  cursor: pointer;
+}
+
+
+.feed-actions-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+
+.social-feed-list {
+  display: grid;
+  gap: 0;
+}
+
+
+.feed-item-wrap {
+  display: grid;
+}
+
+
+.social-post p {
+  margin: 8px 0 12px;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+
+.mention-link {
+  color: #8ecdf8;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+
+a.mention-link:hover {
+  text-decoration: underline;
+}
+
+
+.spotify-card {
+  display: grid;
+  gap: 10px;
+  margin: 10px 0 12px;
+  overflow: hidden;
+}
+
+
+.spotify-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 900;
+}
+
+
+.spotify-card-head span,
+.spotify-card-head a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+
+.spotify-card-head a {
+  color: #1ed760;
+}
+
+
+.spotify-card-head svg {
+  width: 17px;
+  height: 17px;
+}
+
+
+.spotify-card iframe {
+  width: 100%;
+  height: 152px;
+  border: 0;
+  border-radius: 12px;
+}
+
+.session-loading-card {
+  min-height: min(520px, 72vh);
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 12px;
+  padding: 28px;
+  text-align: center;
+  border-bottom: 1px solid #2f3336;
+  background:
+    radial-gradient(
+      circle at 50% 36%,
+      rgba(255, 111, 25, 0.18),
+      transparent 32%
+    ),
+    #000;
+}

@@ -1,0 +1,14 @@
+.wallet-package-trigger:hover {
+  border-color: rgba(29, 155, 240, 0.55);
+  background: #080d12;
+}
+
+
+.wallet-package-trigger > svg:first-child {
+  width: 36px;
+  height: 36px;
+  padding: 8px;
+  border-radius: 999px;
+  color: #8ecdf8;
+  background: rgba(29, 155, 240, 0.12);
+}

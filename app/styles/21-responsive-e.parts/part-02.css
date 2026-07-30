@@ -1,0 +1,264 @@
+.spotify-card iframe {
+  border-radius: 12px;
+}
+
+
+.feed-actions-row {
+  padding: 12px 16px;
+  border-bottom: 1px solid #2f3336;
+}
+
+
+.feed-actions-row .ghost,
+.quiz-card .ghost {
+  border-color: #2f3336;
+  border-radius: 999px;
+  background: transparent;
+}
+
+
+.badge-chip,
+.verified-chip {
+  color: #d8c7ff;
+  background: rgba(124, 92, 255, 0.14);
+}
+
+
+.badge-chip.badge-admin,
+.verified-chip.badge-admin {
+  color: #8ecdf8;
+  border: 1px solid rgba(29, 155, 240, 0.42);
+  background: rgba(29, 155, 240, 0.14);
+  box-shadow: none;
+}
+
+
+.verified-chip.badge-admin {
+  min-height: 36px;
+  padding-inline: 15px;
+  text-shadow: none;
+}
+
+
+.badge-chip.badge-admin svg,
+.verified-chip.badge-admin svg {
+  color: #8ecdf8;
+  filter: none;
+}
+
+
+.post-badge-list,
+.profile-badge-list,
+.admin-assigned-badges {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+
+.admin-assigned-badges {
+  max-width: 100%;
+}
+
+
+.admin-assigned-badges button {
+  min-height: 34px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 9px;
+  border: 1px solid #2f3336;
+  border-radius: 999px;
+  color: #e7e9ea;
+  background: #050505;
+  font-size: 0.78rem;
+  font-weight: 850;
+}
+
+
+.admin-assigned-badges button > svg {
+  width: 14px;
+  height: 14px;
+}
+
+
+.badge-label-chip {
+  min-width: 0;
+  min-height: 34px;
+  max-width: 100%;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 11px;
+  border: 1px solid #2f3336;
+  border-radius: 999px;
+  color: #e7e9ea;
+  background: #070707;
+  font-size: 0.82rem;
+  font-weight: 900;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+
+.badge-label-chip span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+.badge-label-chip svg {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+  stroke-width: 2.4;
+}
+
+
+.badge-chip.badge-blue,
+.badge-label-chip.badge-blue,
+.badge-chip.badge-alevi,
+.badge-label-chip.badge-alevi,
+.verified-chip.badge-blue,
+.verified-chip.badge-alevi {
+  color: #9bd7ff;
+  border-color: rgba(55, 126, 184, 0.58);
+  background: #102033;
+  box-shadow: none;
+}
+
+
+.badge-chip.badge-gold,
+.badge-label-chip.badge-gold,
+.badge-chip.badge-muhtesem-alevi,
+.badge-label-chip.badge-muhtesem-alevi,
+.verified-chip.badge-gold,
+.verified-chip.badge-muhtesem-alevi {
+  color: #ffd77a;
+  border-color: rgba(166, 124, 39, 0.6);
+  background: #33270d;
+  box-shadow: none;
+}
+
+
+.badge-chip.badge-mint,
+.badge-label-chip.badge-mint,
+.badge-chip.badge-tam-alevi,
+.badge-label-chip.badge-tam-alevi,
+.verified-chip.badge-mint,
+.verified-chip.badge-tam-alevi {
+  color: #8bf0df;
+  border-color: rgba(47, 143, 122, 0.58);
+  background: #0e2a25;
+  box-shadow: none;
+}
+
+
+.badge-chip.badge-rose,
+.badge-label-chip.badge-rose,
+.verified-chip.badge-rose {
+  color: #ff9bb5;
+  border-color: rgba(171, 75, 105, 0.62);
+  background: #32151f;
+  box-shadow: none;
+}
+
+
+.badge-chip.badge-violet,
+.badge-label-chip.badge-violet,
+.verified-chip.badge-violet {
+  color: #c9b8ff;
+  border-color: rgba(117, 95, 183, 0.62);
+  background: #241a3d;
+  box-shadow: none;
+}
+
+
+.badge-chip.badge-cyan,
+.badge-label-chip.badge-cyan,
+.verified-chip.badge-cyan {
+  color: #8be9fb;
+  border-color: rgba(40, 137, 158, 0.62);
+  background: #0c2630;
+  box-shadow: none;
+}
+
+
+.badge-chip.badge-lime,
+.badge-label-chip.badge-lime,
+.verified-chip.badge-lime {
+  color: #b8ef72;
+  border-color: rgba(91, 136, 45, 0.62);
+  background: #1b2a10;
+  box-shadow: none;
+}
+
+
+.badge-chip.badge-amber,
+.badge-label-chip.badge-amber,
+.verified-chip.badge-amber {
+  color: #ffc16b;
+  border-color: rgba(157, 103, 28, 0.62);
+  background: #30200a;
+  box-shadow: none;
+}
+
+
+.badge-chip.badge-slate,
+.badge-label-chip.badge-slate,
+.verified-chip.badge-slate {
+  color: #d5dde8;
+  border-color: rgba(79, 91, 109, 0.72);
+  background: #171c23;
+  box-shadow: none;
+}
+
+
+.badge-chip.badge-admin,
+.badge-label-chip.badge-admin,
+.verified-chip.badge-admin {
+  color: #8ecdf8;
+  border-color: rgba(29, 155, 240, 0.48);
+  background: #0c2133;
+  box-shadow: none;
+}
+
+
+.social-shell:not(.auth-shell) .profile-stats-strip article {
+  border-bottom: 0;
+  border-top: 1px solid #16181c;
+  border-right: 1px solid #16181c;
+  background: #000;
+}
+
+
+.social-shell:not(.auth-shell) .profile-stats-strip article:nth-child(2n) {
+  border-right: 0;
+}
+
+
+.auth-shell {
+  background: #000;
+}
+
+
+.auth-card {
+  border-color: #2f3336;
+  border-radius: 24px;
+  background: #000;
+  box-shadow: none;
+}
+
+
+.legal-card {
+  width: min(680px, calc(100% - 28px));
+}
+
+
+.legal-copy {
+  display: grid;
+  gap: 8px;
+}

@@ -1,0 +1,89 @@
+.studio-moderator-panel .creator-band-head > svg {
+  width: 24px;
+  height: 24px;
+  color: #83d7ff;
+}
+
+
+.studio-settings-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(12px);
+}
+
+
+.studio-settings-modal {
+  width: min(680px, 100%);
+  max-height: min(760px, 88vh);
+  overflow: auto;
+  padding: 18px;
+  border: 1px solid #2f3336;
+  border-radius: 8px;
+  background: #050606;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+}
+
+
+.studio-community-modal {
+  display: grid;
+  gap: 14px;
+}
+
+
+.studio-community-modal label {
+  display: grid;
+  gap: 8px;
+  color: #a8adb2;
+  font-size: 0.88rem;
+  font-weight: 900;
+}
+
+
+.studio-community-field-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+
+.studio-community-field-head small {
+  color: #71767b;
+  font-size: 0.76rem;
+  font-weight: 850;
+}
+
+
+.studio-community-photo-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: stretch;
+  gap: 10px;
+}
+
+
+.studio-community-photo-picker {
+  min-height: 96px;
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  border: 1px dashed #2f3336;
+  border-radius: 8px;
+  padding: 12px;
+  color: #e7e9ea;
+  background: #000;
+  text-align: left;
+  cursor: pointer;
+}
+
+
+.studio-community-photo-picker:hover {
+  border-color: #8ecdf8;
+  background: #050b0f;
+}

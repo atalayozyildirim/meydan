@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Meydan">
+  <defs>
+    <linearGradient id="meydan-mark" x1="116" y1="72" x2="398" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d8c7ff"/>
+      <stop offset="0.48" stop-color="#ff5f8f"/>
+      <stop offset="1" stop-color="#ff8b67"/>
+    </linearGradient>
+  </defs>
+  <path
+    d="M256 62c15 101 57 148 158 163-101 15-143 62-158 163-15-101-57-148-158-163 101-15 143-62 158-163Z"
+    fill="none"
+    stroke="url(#meydan-mark)"
+    stroke-linejoin="round"
+    stroke-width="42"
+  />
+</svg>

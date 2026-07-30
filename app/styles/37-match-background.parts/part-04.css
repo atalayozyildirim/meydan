@@ -1,0 +1,281 @@
+.boost-option-copy em {
+  display: -webkit-box;
+  overflow: hidden;
+  font-size: 0.72rem;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+}
+
+.boost-option-actions {
+  flex: 0 0 auto;
+}
+
+.boost-option-actions a {
+  width: 34px;
+  height: 34px;
+}
+
+.wallet-dashboard-stats {
+  grid-template-columns: 1fr;
+  gap: 8px;
+  margin-top: 0;
+}
+
+.wallet-stat-card {
+  grid-template-columns: 34px minmax(0, 1fr) auto;
+  gap: 4px 9px;
+  padding: 10px;
+}
+
+.wallet-stat-card svg {
+  grid-row: 1 / 2;
+  width: 34px;
+  height: 34px;
+  padding: 8px;
+}
+
+.wallet-stat-card strong {
+  font-size: 1rem;
+  text-align: right;
+}
+
+.wallet-history-panel {
+  margin-top: 0;
+}
+
+.wallet-filter-tabs button {
+  min-height: 30px;
+  padding-inline: 10px;
+  font-size: 0.78rem;
+}
+
+.wallet-history-list-modern article {
+  padding: 10px;
+}
+
+.wallet-empty-state {
+  min-height: 160px;
+  padding: 22px 14px;
+}
+
+@media (max-width: 1180px) {
+  .social-shell:not(.auth-shell):has(.store-page) {
+    --app-nav-left: max(0px, calc((100vw - 1360px) / 2));
+    width: min(1360px, 100%);
+    grid-template-columns: 240px minmax(0, 1fr);
+  }
+
+  .wallet-dashboard-grid {
+    grid-template-columns: 340px minmax(0, 1fr);
+    gap: 18px;
+  }
+}
+
+@media (max-width: 980px) {
+  .wallet-dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wallet-left-rail {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .wallet-dashboard-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .store-page {
+    padding: 12px;
+  }
+
+  .wallet-dashboard-stats,
+  .store-product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wallet-notice-banner,
+  .boost-option-card {
+    grid-template-columns: 36px minmax(0, 1fr);
+  }
+
+  .wallet-notice-banner .wallet-primary-button,
+  .boost-option-actions {
+    grid-column: 1 / -1;
+  }
+
+  .wallet-primary-button,
+  .wallet-secondary-button {
+    width: 100%;
+    white-space: normal;
+  }
+}
+
+.match-shell .match-app,
+.match-shell .maintenance-phone {
+  --match-pointer-x: 50%;
+  --match-pointer-y: 50%;
+  position: relative;
+  width: min(1180px, 100%);
+  height: min(860px, calc(100dvh - 32px));
+  min-height: min(680px, calc(100dvh - 32px));
+  justify-self: center;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid #2f3336;
+  border-radius: 8px;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px), #020404;
+  background-size: 58px 58px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.42);
+}
+
+.match-shell .match-app::before,
+.match-shell .match-app::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  transition: opacity 180ms ease;
+}
+
+.match-shell .match-app::before {
+  z-index: 0;
+  opacity: 0;
+  background: radial-gradient(
+    circle at var(--match-pointer-x) var(--match-pointer-y),
+    rgba(255, 255, 255, 0.18),
+    rgba(245, 245, 244, 0.1) 18%,
+    transparent 34%
+  );
+}
+
+.match-shell .match-app::after {
+  z-index: 0;
+  opacity: 0.48;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(rgba(245, 245, 244, 0.06) 1px, transparent 1px);
+  background-size: 96px 96px;
+  mask-image: radial-gradient(
+    circle at var(--match-pointer-x) var(--match-pointer-y),
+    #000 0 150px,
+    transparent 290px
+  );
+}
+
+.match-shell .match-app:hover::before {
+  opacity: 1;
+}
+
+.match-shell .ambient {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.1), transparent 30%),
+    linear-gradient(315deg, rgba(245, 245, 244, 0.08), transparent 28%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.025) 0,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px,
+      transparent 72px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.025) 0,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px,
+      transparent 72px
+    );
+  pointer-events: none;
+}
+
+.match-shell .ambient::before {
+  content: "";
+  position: absolute;
+  inset: 72px;
+  opacity: 0.22;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.18) 0 1px, transparent 1px 100%),
+    linear-gradient(rgba(245, 245, 244, 0.14) 0 1px, transparent 1px 100%);
+  background-size: 96px 96px;
+}
+
+.match-shell .status {
+  z-index: 2;
+  min-height: 58px;
+  padding: 0 18px;
+  border-bottom: 1px solid #2f3336;
+  color: #d7dbdc;
+  background: rgba(0, 0, 0, 0.72);
+}
+
+.match-shell .match-status-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.match-shell .match-sound-toggle {
+  min-height: 30px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 10px;
+  border: 1px solid #2f3336;
+  border-radius: 999px;
+  color: #e8eaed;
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.match-shell .match-sound-toggle:hover {
+  border-color: rgba(245, 245, 244, 0.55);
+  background: rgba(245, 245, 244, 0.1);
+}
+
+.match-shell .match-sound-toggle svg {
+  width: 15px;
+  height: 15px;
+}
+
+.match-shell .live-dot {
+  min-height: 30px;
+  padding: 0 11px;
+  border: 1px solid #2f3336;
+  border-radius: 999px;
+  background: #050707;
+  color: #d7dbdc;
+  text-transform: lowercase;
+}
+
+.match-shell .live-dot::before {
+  background: var(--match-mint);
+  box-shadow: 0 0 12px rgba(245, 245, 244, 0.55);
+}
+
+.match-shell .panel {
+  z-index: 1;
+  width: min(650px, calc(100% - 32px));
+  margin: auto;
+  padding: clamp(18px, 3vw, 30px);
+  border: 1px solid var(--match-line);
+  border-radius: 8px;
+  background: var(--match-panel);
+  box-shadow: none;
+}
+
+.match-shell .intro-panel,
+.match-shell .quiz-panel,
+.match-shell .auth-panel,
+.match-shell .approved-panel,
+.match-shell .blocked-panel,
+.match-shell .maintenance-panel {
+  display: grid;
+  gap: 14px;
+  text-align: left;
+}

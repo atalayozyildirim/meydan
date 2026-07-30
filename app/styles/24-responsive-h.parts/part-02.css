@@ -1,0 +1,280 @@
+.studio-clip-icon {
+  display: grid;
+  place-items: center;
+  color: #e7e9ea;
+}
+
+.studio-top-clips strong {
+  display: block;
+  overflow: hidden;
+  color: #e7e9ea;
+  font-size: 0.86rem;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.studio-top-clips small {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 4px;
+  color: #a1a7ae;
+}
+
+.studio-top-clips small svg {
+  width: 14px;
+  height: 14px;
+}
+
+.studio-kick-rewards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 9px;
+}
+
+.studio-kick-rewards article {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 10px minmax(0, 1fr);
+  align-items: center;
+  gap: 9px;
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid rgba(47, 51, 54, 0.62);
+  border-radius: 0;
+  background: transparent;
+}
+
+.studio-kick-rewards article > span {
+  width: 10px;
+  height: 34px;
+  border-radius: 999px;
+}
+
+.studio-kick-rewards strong {
+  display: block;
+  overflow: hidden;
+  color: #e7e9ea;
+  font-size: 0.86rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.studio-kick-rewards small {
+  color: #a1a7ae;
+  font-weight: 800;
+}
+
+
+.studio-connection-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  width: fit-content;
+  max-width: min(100%, 360px);
+  padding: 4px 10px;
+  border: 1px solid #34404c;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 850;
+  color: #9aa4b2;
+  background: rgba(8, 11, 16, 0.68);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+.studio-connection-pill.status-connected {
+  background: rgba(0, 186, 124, 0.08);
+}
+
+
+.studio-connection-pill.status-pending,
+.studio-connection-pill.status-no_channel {
+  border-color: #3d4144;
+}
+
+
+.studio-connection-detail {
+  margin: 8px 0 0;
+  font-size: 0.84rem;
+  color: #71767b;
+}
+
+
+.studio-ai-sub {
+  margin: 4px 0 0;
+  font-size: 0.82rem;
+  color: #71767b;
+}
+
+
+.studio-status-inline {
+  flex-shrink: 0;
+  margin: 0;
+  padding: 10px 24px;
+}
+
+
+.studio-tabs-bar {
+  display: flex;
+  flex-shrink: 0;
+  gap: 0;
+  padding: 0 12px;
+  border-bottom: 1px solid #2f3336;
+  overflow-x: auto;
+}
+
+
+.studio-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 16px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  color: #71767b;
+  font-size: 0.95rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+
+.studio-tab-btn:hover {
+  color: #e7e9ea;
+  background: rgba(231, 233, 234, 0.04);
+}
+
+
+.studio-tab-btn.active {
+  color: #e7e9ea;
+}
+
+
+.studio-tab-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+
+.studio-tab-panel {
+  flex: 1;
+  min-height: 0;
+}
+
+
+.studio-tab-panel-inner {
+  min-height: 0;
+}
+
+
+.studio-scroll-panel {
+  padding: 24px 28px 32px;
+  overflow-y: auto;
+}
+
+
+.studio-overview-tab {
+  overflow-y: auto;
+}
+
+
+.studio-overview-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 24px 28px 28px;
+}
+
+
+.studio-overview-command {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #202427;
+}
+
+
+.studio-overview-command h2 {
+  margin: 4px 0 0;
+  color: #f4f6f8;
+  font-size: clamp(1.35rem, 2vw, 1.85rem);
+  line-height: 1.08;
+}
+
+
+.studio-overview-switcher {
+  display: flex;
+  gap: 8px;
+  width: fit-content;
+  max-width: 100%;
+  padding: 4px;
+  border: 1px solid #2f3336;
+  border-radius: 8px;
+  background: rgba(6, 8, 8, 0.72);
+  overflow-x: auto;
+}
+
+
+.studio-overview-switch-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 8px 14px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: #71767b;
+  font-size: 0.88rem;
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+
+.studio-overview-switch-btn:hover {
+  color: #e7e9ea;
+  background: rgba(231, 233, 234, 0.04);
+}
+
+
+.studio-overview-switch-btn.active {
+  background: rgba(231, 233, 234, 0.075);
+  box-shadow: inset 0 -2px 0 currentColor;
+}
+
+
+.studio-overview-switch-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+
+.studio-charts-section {
+  border: 1px solid #202427;
+  border-radius: 8px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.025), transparent 220px),
+    #030404;
+  overflow: hidden;
+}
+
+
+.studio-channel-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin: 18px 28px 0;
+  padding: 16px 18px;
+  border: 1px solid rgba(255, 145, 0, 0.45);
+  border-radius: 8px;
+  background: linear-gradient(90deg, rgba(255, 145, 0, 0.13), rgba(255, 145, 0, 0.035));
+}

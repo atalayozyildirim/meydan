@@ -1,0 +1,289 @@
+.feed-empty-state,
+.following-empty {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  width: min(100%, 360px);
+  margin: 48px auto;
+  padding: 0 24px;
+}
+
+
+.feed-empty-state h2,
+.following-empty h2 {
+  margin: 0;
+  color: #e7e9ea;
+  font-size: 1.9rem;
+  line-height: 1.12;
+}
+
+
+.feed-empty-state p,
+.following-empty p {
+  margin: 0;
+  color: #71767b;
+  font-size: 0.98rem;
+  font-weight: 750;
+  line-height: 1.45;
+}
+
+
+.feed-empty-state .post-button,
+.following-empty .post-button {
+  min-width: 96px;
+  justify-content: center;
+  margin-top: 10px;
+  border-radius: 999px;
+  background: #1d9bf0;
+  text-decoration: none;
+}
+
+
+.feed-empty-state .post-button:hover:not(:disabled),
+.following-empty .post-button:hover:not(:disabled) {
+  background: #1a8cd8;
+}
+
+
+.profile-about-card {
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+  border-bottom: 1px solid #2f3336;
+  background: #000;
+}
+
+
+.profile-action-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  border-bottom: 1px solid #2f3336;
+  background: #000;
+}
+
+
+.profile-action-panel > div:first-child {
+  min-width: 0;
+}
+
+
+.profile-about-card h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+
+.profile-action-panel h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+
+.profile-action-panel > .copy {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+
+.profile-action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+
+.profile-following-link {
+  text-decoration: none;
+}
+
+
+.profile-social-panel {
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+  border-bottom: 1px solid #2f3336;
+  background: #020404;
+}
+
+
+.profile-social-grid {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+
+.profile-stats-strip article.profile-social-stat {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+
+.profile-social-stat .test2-1 {
+  min-width: 0;
+  margin: 0;
+}
+
+
+.profile-social-stat .profile-social-grid {
+  width: 100%;
+  min-width: 0;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+
+.profile-social-empty {
+  display: flex;
+  width: 100%;
+  min-height: 44px;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  color: #8b98a5;
+  font-size: 0.9rem;
+  font-weight: 850;
+  line-height: 1.25;
+}
+
+
+.profile-social-empty::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: #1d9bf0;
+  box-shadow: 0 0 0 5px rgba(29, 155, 240, 0.12);
+  flex: 0 0 auto;
+}
+
+
+.public-profile-socials {
+  padding: 0 18px 18px;
+  border-bottom: 1px solid #2f3336;
+}
+
+
+.profile-social-card {
+  display: grid;
+  min-height: 78px;
+  align-content: center;
+  gap: 5px;
+  padding: 13px;
+  border: 1px solid #2f3336;
+  border-radius: 8px;
+  color: #e7e9ea;
+  background: #050505;
+  text-decoration: none;
+  transition:
+    border-color 0.16s ease,
+    transform 0.16s ease,
+    background 0.16s ease;
+}
+
+
+.profile-social-card:hover {
+  transform: translateY(-1px);
+  border-color: #536471;
+  background: #080a0a;
+}
+
+
+.profile-social-card svg {
+  width: 18px;
+  height: 18px;
+}
+
+
+.profile-social-card span {
+  color: #71767b;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+
+.profile-social-card strong {
+  min-width: 0;
+  overflow: hidden;
+  font-size: 0.95rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+.profile-social-card.social-kick {
+  border-color: rgba(83, 252, 24, 0.28);
+}
+
+
+.profile-social-card.social-twitch {
+  border-color: rgba(145, 70, 255, 0.32);
+}
+
+
+.profile-social-card.social-instagram {
+  border-color: rgba(255, 122, 163, 0.34);
+}
+
+
+.profile-form-grid,
+.withdraw-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+
+.withdraw-form .post-button {
+  align-self: end;
+}
+
+
+.profile-about-card textarea {
+  width: 100%;
+  min-height: 92px;
+  resize: vertical;
+  border: 0;
+  border-bottom: 1px solid #2f3336;
+  outline: 0;
+  color: #e7e9ea;
+  background: transparent;
+  line-height: 1.5;
+}
+
+
+.profile-about-card textarea::placeholder,
+.profile-about-text {
+  color: #71767b;
+}
+
+
+.profile-about-text {
+  margin: 10px 0 0;
+  max-width: 42rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+
+.outline-pill {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  padding: 0 16px;
+  border: 1px solid #2f3336;
+  border-radius: 999px;
+  color: #e7e9ea;
+  background: #000;
+  font-weight: 850;
+  cursor: pointer;
+}

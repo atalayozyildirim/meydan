@@ -1,0 +1,80 @@
+@media (max-width: 720px) {
+.creator-band-head,
+  .creator-api-band {
+    align-items: flex-start;
+  }
+
+  .creator-band-head,
+  .creator-api-band,
+  .creator-api-band > div:last-child {
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .creator-chart {
+    gap: 7px;
+    padding: 12px;
+  }
+
+  .creator-chart-bars {
+    height: 170px;
+  }
+
+  .kick-links-hero,
+  .creator-apply-card,
+  .creator-approval-card {
+    grid-template-columns: 48px minmax(0, 1fr);
+  }
+
+  .kick-link-counters,
+  .creator-action-row,
+  .creator-apply-card .post-button {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+  }
+
+  .identity-form {
+    grid-template-columns: 1fr;
+  }
+
+  .creator-approval-card {
+    padding: 18px;
+  }
+
+  .creator-approval-icon {
+    width: 48px;
+    height: 48px;
+    box-shadow: 0 0 0 6px rgba(29, 155, 240, 0.12);
+  }
+
+  .creator-approval-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .creator-approval-card .identity-form {
+    grid-template-columns: 1fr;
+  }
+
+  .creator-approval-card .post-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .package-modal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .leaderboard-row {
+    grid-template-columns: 38px 46px minmax(0, 1fr);
+  }
+
+  .leaderboard-row > span {
+    grid-column: 2 / -1;
+  }
+
+  .outline-pill,
+  .token-package-card {
+    width: 100%;
+  }
+}

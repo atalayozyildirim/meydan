@@ -1,0 +1,100 @@
+.match-shell .feed-header {
+  padding: 16px;
+  border: 1px solid var(--match-line);
+  border-radius: 8px;
+  background: var(--match-panel);
+}
+
+.match-shell .feed-layout {
+  display: grid;
+  grid-template-columns: minmax(300px, 0.76fr) minmax(0, 1.24fr);
+  gap: 12px;
+  min-height: 0;
+}
+
+.match-shell .feed-sidebar,
+.match-shell .feed-list {
+  min-height: 0;
+}
+
+.match-shell .composer,
+.match-shell .feed-post {
+  padding: 14px;
+}
+
+.match-shell .report-modal {
+  border-radius: 8px;
+  background: #050707;
+}
+
+@media (max-width: 760px) {
+  .match-shell {
+    padding: 0;
+  }
+
+  .match-shell .match-app,
+  .match-shell .maintenance-phone {
+    width: 100%;
+    height: 100dvh;
+    min-height: 100dvh;
+    border-radius: 0;
+    border-inline: 0;
+  }
+
+  .match-shell .status {
+    min-height: 54px;
+  }
+
+  .match-shell .panel {
+    width: calc(100% - 24px);
+    margin: auto 12px;
+  }
+
+  .match-shell .match-screen,
+  .match-shell .match-screen.chatting,
+  .match-shell .feed-layout {
+    grid-template-columns: 1fr;
+    grid-template-areas: none;
+  }
+
+  .match-shell .match-header,
+  .match-shell .match-feedback,
+  .match-shell .profile-card,
+  .match-shell .special-match-card,
+  .match-shell .decision-panel,
+  .match-shell .online-users-panel,
+  .match-shell .chat,
+  .match-shell .action-row,
+  .match-shell .own-avatar-preview {
+    grid-area: auto;
+  }
+
+  .match-shell .match-screen,
+  .match-shell .feed-screen {
+    padding: 12px;
+  }
+
+  .match-shell .match-header {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .match-shell .match-pill {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .match-shell .profile-card {
+    grid-template-columns: 56px minmax(0, 1fr);
+  }
+
+  .match-shell .compatibility {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .match-shell .chat {
+    min-height: 260px;
+  }
+}

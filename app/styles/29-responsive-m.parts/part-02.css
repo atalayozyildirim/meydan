@@ -1,0 +1,253 @@
+.studio-ai-bar-row span,
+.studio-ai-bar-row strong {
+  color: #aab0b5;
+  font-size: 0.76rem;
+  font-weight: 850;
+}
+
+
+.studio-ai-bar-row i {
+  display: block;
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #1d1f23;
+}
+
+
+.studio-ai-bar-row b {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #8ecdf8;
+  transform-origin: left center;
+  animation: studioAiBarGrow 0.78s cubic-bezier(0.2, 0.85, 0.2, 1) both;
+  animation-delay: calc(var(--bar-index, 0) * 75ms);
+}
+
+
+.studio-ai-bar-row.tone-positive b,
+.studio-ai-spark.tone-positive i {
+  background: #53fc18;
+}
+
+
+.studio-ai-bar-row.tone-warning b,
+.studio-ai-spark.tone-warning i {
+  background: #ff9100;
+}
+
+
+.studio-ai-spark-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  align-items: end;
+  gap: 7px;
+  min-height: 168px;
+}
+
+
+.studio-ai-spark {
+  min-width: 0;
+  display: grid;
+  grid-template-rows: 1fr auto auto;
+  gap: 6px;
+  height: 168px;
+}
+
+
+.studio-ai-spark i {
+  align-self: end;
+  display: block;
+  min-height: 6px;
+  border-radius: 6px 6px 2px 2px;
+  background: #8ecdf8;
+  transform-origin: bottom center;
+  animation: studioAiSparkGrow 0.78s cubic-bezier(0.2, 0.85, 0.2, 1) both;
+  animation-delay: calc(var(--spark-index, 0) * 70ms);
+}
+
+
+.studio-ai-spark span {
+  color: #c9d0d6;
+  font-size: 0.7rem;
+  font-weight: 850;
+  text-align: center;
+}
+
+
+.studio-ai-spark small {
+  color: #71767b;
+  font-size: 0.62rem;
+  font-weight: 750;
+  line-height: 1.2;
+  text-align: center;
+}
+
+
+.studio-ai-risk-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+
+.studio-ai-risk-strip article {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #2f3336;
+  border-radius: 8px;
+  background: #050505;
+}
+
+
+.studio-ai-risk-strip article.tone-positive {
+  border-color: rgba(83, 252, 24, 0.28);
+}
+
+
+.studio-ai-risk-strip article.tone-warning {
+  border-color: rgba(255, 145, 0, 0.34);
+}
+
+
+.studio-ai-risk-strip strong {
+  display: block;
+  color: #f4f6f8;
+  font-size: 0.9rem;
+}
+
+
+.studio-ai-risk-strip p {
+  margin: 6px 0 0;
+  color: #aab0b5;
+  font-size: 0.8rem;
+  font-weight: 750;
+  line-height: 1.38;
+}
+
+
+.studio-ai-insight-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+
+.studio-ai-insight-panel,
+.studio-ai-actions {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #2f3336;
+  border-radius: 8px;
+  background: #050505;
+}
+
+
+.studio-ai-insight-panel.tone-positive {
+  border-color: rgba(83, 252, 24, 0.3);
+}
+
+
+.studio-ai-insight-panel.tone-warning {
+  border-color: rgba(255, 145, 0, 0.3);
+}
+
+
+.studio-ai-section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+
+.studio-ai-section-title svg {
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
+  color: #8ecdf8;
+}
+
+
+.studio-ai-section-title span {
+  display: block;
+  color: #cbb7ff;
+  font-size: 0.74rem;
+  font-weight: 950;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+
+.studio-ai-section-title strong {
+  display: block;
+  margin-top: 2px;
+  color: #f4f6f8;
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+
+.studio-ai-insight-panel p {
+  margin: 0;
+  color: #c9d0d6;
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+
+
+.studio-ai-evidence-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 13px;
+}
+
+
+.studio-ai-evidence-list span {
+  min-width: 0;
+  max-width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #2f3336;
+  border-radius: 8px;
+  color: #aab0b5;
+  background: #000;
+  font-size: 0.76rem;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+
+
+.studio-ai-confidence {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #2f3336;
+}
+
+
+.studio-ai-confidence small,
+.studio-ai-chat-split small {
+  color: #71767b;
+  font-size: 0.72rem;
+  font-weight: 850;
+  text-transform: uppercase;
+}
+
+
+.studio-ai-confidence strong,
+.studio-ai-chat-split strong {
+  color: #f4f6f8;
+  font-size: 0.9rem;
+}
+
+
+.studio-ai-chat-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}

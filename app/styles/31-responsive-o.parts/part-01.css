@@ -1,0 +1,290 @@
+@media (max-width: 1100px) {
+.studio-kpi-grid,
+  .studio-kpi-grid-6,
+  .studio-stream-profile-grid,
+  .studio-category-grid,
+  .studio-professional-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .studio-kpi-card:nth-child(2n),
+  .studio-stream-profile-stat:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .studio-charts-split {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-advanced-chart-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-streamcharts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-ai-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-ai-panel {
+    border-right: 0;
+    border-bottom: 1px solid #2f3336;
+  }
+
+  .studio-ai-kpi-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .studio-ai-action-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-giveaway-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-giveaway-form {
+    border-right: 0;
+    border-bottom: 1px solid #2f3336;
+  }
+
+  .studio-quiz-layout,
+  .studio-quiz-option-input,
+  .studio-moderator-add {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-moderator-list article {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .studio-moderator-list article .outline-pill {
+    grid-column: 1 / -1;
+    width: fit-content;
+  }
+}
+
+
+@media (max-width: 720px) {
+  .studio-quiz-public {
+    padding: 18px;
+  }
+
+  .studio-quiz-public-card {
+    padding: 24px;
+  }
+
+  .studio-quiz-public-topline,
+  .studio-quiz-public-question,
+  .studio-quiz-public-option {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-quiz-public-topline {
+    display: grid;
+  }
+
+  .studio-quiz-public-votes {
+    width: 100%;
+  }
+
+  .studio-quiz-public-option b {
+    text-align: left;
+  }
+
+  .studio-quiz-results-card {
+    min-height: calc(100vh - 36px);
+  }
+
+  .studio-quiz-results-head,
+  .studio-quiz-results-answer,
+  .studio-quiz-results-ranking article {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-quiz-results-stat {
+    width: 100%;
+  }
+
+  .studio-quiz-results-ranking article small {
+    justify-self: start;
+  }
+
+  .studio-workspace {
+    min-height: auto;
+  }
+
+  .studio-overview-ai {
+    padding: 18px !important;
+  }
+
+  .studio-ai-executive-head {
+    display: grid;
+  }
+
+  .studio-ai-overview-card,
+  .studio-ai-chart-grid,
+  .studio-ai-risk-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-ai-used-signals {
+    justify-content: flex-start;
+  }
+
+  .studio-ai-status-chip {
+    width: 100%;
+  }
+
+  .studio-ai-kpi-grid,
+  .studio-ai-insight-grid,
+  .studio-ai-chat-split {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-social-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .settings-page {
+    border-inline: 0;
+  }
+
+  .settings-page .feed-title {
+    padding: 20px 16px;
+  }
+
+  .settings-profile-card {
+    grid-template-columns: 64px minmax(0, 1fr);
+    margin: 16px;
+  }
+
+  .settings-profile-card .post-button {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  .settings-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 14px;
+  }
+
+  .settings-grid {
+    grid-template-columns: 1fr;
+    padding: 0 16px 18px;
+  }
+
+  .settings-card .outline-pill,
+  .settings-card .danger-action {
+    width: 100%;
+  }
+
+  .profile-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-platform-switcher button {
+    flex: 1 1 140px;
+    justify-content: center;
+  }
+
+  .studio-streamcharts-embedded {
+    padding: 18px;
+  }
+
+  .studio-professional-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-stream-profile-grid,
+  .studio-category-grid,
+  .studio-kpi-grid,
+  .studio-kpi-grid-6,
+  .studio-category-insight-grid,
+  .studio-channel-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .studio-overview-command {
+    display: grid;
+    align-items: stretch;
+  }
+
+  .studio-kpi-card,
+  .studio-stream-profile-stat,
+  .studio-category-insight-grid article {
+    border-right: 0;
+    border-bottom: 1px solid #202427;
+  }
+
+  .studio-kpi-card:nth-child(2n + 1),
+  .studio-stream-profile-stat:nth-child(2n + 1),
+  .studio-category-insight-grid article:nth-child(2n + 1) {
+    border-right: 1px solid #202427;
+  }
+
+  .studio-kpi-card:last-child,
+  .studio-stream-profile-stat:last-child,
+  .studio-category-insight-grid article:last-child {
+    border-bottom: 0;
+  }
+
+  .studio-stream-profile-head {
+    display: grid;
+  }
+
+  .studio-chart-title-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .kick-link-card,
+  .kick-link-preview {
+    grid-template-columns: 1fr;
+  }
+
+  .kick-link-preview-media {
+    min-height: 120px;
+  }
+
+  .studio-page .feed-title {
+    padding: 20px 16px;
+  }
+
+  .studio-page-head {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-page .feed-refresh-icon {
+    position: absolute;
+    top: 18px;
+    right: 16px;
+  }
+
+  .studio-channel-meta,
+  .studio-channel-info-panel,
+  .studio-platform-switcher {
+    width: 100%;
+  }
+
+  .studio-channel-info-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-channel-meta {
+    grid-template-columns: 40px minmax(0, 1fr);
+  }
+
+  .studio-channel-emote-row {
+    grid-template-columns: 1fr;
+    grid-column: 1 / -1;
+  }
+
+  .studio-platform-mark-sm {
+    width: 40px;
+    height: 40px;
+  }
+}

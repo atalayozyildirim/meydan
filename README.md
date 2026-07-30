@@ -10,7 +10,6 @@ Production domain:
 https://meydan-md8t.onrender.com
 ```
 
-Ozel domain eklenecekse buraya yaz:
 
 
 
